@@ -12,12 +12,16 @@ export const metadata: Metadata = {
 
 export default function SintomasPage() {
   return (
-    <main className="mx-auto max-w-6xl px-4">
-      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Síntomas" }]} />
-      <header className="mb-8 pt-4">
-        <h1 className="font-heading text-3xl font-bold text-foreground">Síntomas</h1>
-      </header>
-      <div className="grid gap-6 pb-16 sm:grid-cols-2 lg:grid-cols-3">
+    <main>
+      <div className="bg-plum text-plum-foreground">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-2">
+          <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Síntomas" }]} isDark />
+          <header className="mt-2 px-4">
+            <h1 className="font-heading text-3xl font-bold text-plum-foreground">Síntomas</h1>
+          </header>
+        </div>
+      </div>
+      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 pb-16 sm:grid-cols-2 lg:grid-cols-3">
         {symptoms.map((symptom, i) => (
           <article key={symptom.id} className="group overflow-hidden rounded-[1.75rem] border border-border bg-background">
             <CardImageHeader src={symptom.image} alt={symptom.name} badge={i + 1} />

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     default: `${doctor.title} ${doctor.name} — ${doctor.specialistTitle} en ${doctor.city}`,
     template: `%s | ${doctor.title} ${doctor.name}`,
   },
-  description: `${doctor.title} ${doctor.name}, ${doctor.specialistTitle} con subespecialidad en ${doctor.subspecialty} en ${doctor.city}. Urología ginecológica, ginecología y obstetricia.`,
+  description: `${doctor.title} ${doctor.name}, ${doctor.specialistTitle} con subespecialidad en ${doctor.subspecialty} en ${doctor.city}. Consulta de padecimientos de uroginecología y ginecología.`,
   alternates: { canonical: "/" },
   openGraph: {
     title: `${doctor.title} ${doctor.name} — ${doctor.specialistTitle} en ${doctor.city}`,

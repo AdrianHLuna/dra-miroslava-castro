@@ -28,7 +28,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
-      <div className="bg-primary/5 px-4 py-1 text-center text-xs text-muted-foreground">
+      <div className="bg-plum px-4 py-1.5 text-center text-xs text-plum-foreground/90">
         {formatCredentials(doctor)}
       </div>
       <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-3 px-4 py-3">

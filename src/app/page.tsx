@@ -4,12 +4,14 @@ import { generateHomeSchemas } from "@/lib/schemas";
 import { formatCredentials } from "@/lib/credentials";
 import StructuredData from "@/components/StructuredData";
 import CardImageHeader from "@/components/CardImageHeader";
+import DiseaseCurtainCard from "@/components/DiseaseCurtainCard";
 import HeroFlowMotif from "@/components/HeroFlowMotif";
 import DoctorPhoto from "@/components/DoctorPhoto";
+import AboutPhotoDeck, { type AboutPhotoItem } from "@/components/AboutPhotoDeck";
 import AnimatedStat from "@/components/AnimatedStat";
 import CertificationMedal from "@/components/CertificationMedal";
 import SymptomWaveStrip from "@/components/SymptomWaveStrip";
-import { Banknote, CreditCard, Landmark, MessageCircle, Phone, Wallet } from "lucide-react";
+import { Award, Banknote, CheckCircle2, CreditCard, Landmark, MessageCircle, Phone, Stethoscope, Wallet } from "lucide-react";
 
 const paymentIcons: Record<string, typeof Banknote> = {
   Efectivo: Banknote,
@@ -17,6 +19,42 @@ const paymentIcons: Record<string, typeof Banknote> = {
   "Tarjeta de débito": CreditCard,
   "Tarjeta de crédito": Wallet,
 };
+
+const aboutPhotos: AboutPhotoItem[] = [
+  {
+    src: "/images/aboutme3.jpg",
+    alt: "Dra. Miroslava Castro en procedimiento quirúrgico de precisión",
+    caption: "Precisión en cirugía ginecológica",
+    zoomClassName: "scale-[1.04]",
+    objectPositionClassName: "object-center",
+  },
+  {
+    src: "/images/aboutme1.jpg",
+    alt: "Dra. Miroslava Castro en cirugía de mínima invasión con su equipo quirúrgico",
+    caption: "Cirugía de mínima invasión",
+    objectPositionClassName: "object-[center_25%]",
+  },
+  {
+    src: "/images/aboutme5.jpg",
+    alt: "Dra. Miroslava Castro operando bajo las lámparas del quirófano",
+    caption: "Experiencia en casos de alta complejidad",
+    objectPositionClassName: "object-[center_65%]",
+  },
+  {
+    src: "/images/aboutme2.jpg",
+    alt: "Dra. Miroslava Castro durante cirugía reconstructiva vaginal",
+    caption: "Cirugía reconstructiva vaginal",
+    zoomClassName: "scale-[1.04]",
+    objectPositionClassName: "object-center",
+  },
+  {
+    src: "/images/aboutme4.jpg",
+    alt: "Dra. Miroslava Castro concentrada en el detalle quirúrgico",
+    caption: "Atención especializada en quirófano",
+    zoomClassName: "scale-[1.04]",
+    objectPositionClassName: "object-center",
+  },
+];
 
 export default function Home() {
   const whatsappLink = `https://wa.me/${doctor.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
@@ -55,7 +93,7 @@ export default function Home() {
               </a>
               <Link
                 href="/contacto"
-                className="flex items-center gap-2 rounded-full border border-primary/30 px-7 py-4 font-semibold text-primary"
+                className="flex items-center gap-2 rounded-full border border-plum/30 px-7 py-4 font-semibold text-plum transition-colors hover:bg-plum hover:text-plum-foreground"
               >
                 Ver ubicación y horario
               </Link>
@@ -81,27 +119,32 @@ export default function Home() {
       </section>
 
       {doctor.stats && doctor.stats.length > 0 && (
-        <section aria-labelledby="stats-heading" className="border-y border-border bg-surface px-4 py-12">
+        <section aria-labelledby="stats-heading" className="border-y border-primary/20 bg-plum px-4 py-14 text-plum-foreground">
           <h2 id="stats-heading" className="sr-only">
             Cifras del consultorio
           </h2>
           <div className="mx-auto grid max-w-4xl grid-cols-3 gap-6 text-center">
             {doctor.stats.map((stat, i) => (
-              <AnimatedStat key={i} value={stat.value} label={stat.label} />
+              <AnimatedStat key={i} value={stat.value} label={stat.label} inverted />
             ))}
           </div>
         </section>
       )}
 
-      <section aria-labelledby="about-heading" className="px-4 py-20">
-        <div className="mx-auto grid max-w-5xl gap-10 md:grid-cols-[1fr_1.6fr] md:items-start">
-          <DoctorPhoto src="/images/aboutme.jpg" alt={`${doctor.title} ${doctor.name} en su consultorio`} />
+      <section aria-labelledby="about-heading" className="overflow-x-clip px-4 py-20">
+        <div className="mx-auto grid max-w-5xl items-center gap-12 md:grid-cols-[1.05fr_1.35fr]">
+          <AboutPhotoDeck photos={aboutPhotos} />
           <div>
-            <h2 id="about-heading" className="font-heading text-2xl font-bold text-foreground md:text-3xl">
+            {doctor.subspecialty && (
+              <span className="inline-block rounded-full bg-plum px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-plum-foreground">
+                {doctor.subspecialty}
+              </span>
+            )}
+            <h2 id="about-heading" className="font-heading mt-4 text-2xl font-bold text-foreground md:text-3xl">
               Sobre {doctor.title} {doctor.name}
             </h2>
-            <p className="mt-4 text-muted-foreground">{doctor.bio}</p>
-            <p className="mt-4 text-xs text-muted-foreground">{formatCredentials(doctor)}</p>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">{doctor.bio}</p>
+            <p className="mt-5 text-xs text-muted-foreground">{formatCredentials(doctor)}</p>
           </div>
         </div>
       </section>
@@ -111,21 +154,78 @@ export default function Home() {
           (AGENTS.md §1, hallazgo 2026-11-24), y usa una forma distinta del
           panal hexagonal de `dr-miguel-angel-esquinca` (construido el mismo día). */}
       {doctor.certifications.length > 0 && (
-        <section aria-labelledby="certifications-heading" className="bg-surface px-4 py-24">
-          <div className="mx-auto max-w-4xl text-center">
-            <h2 id="certifications-heading" className="font-heading text-2xl font-bold text-foreground md:text-3xl">
+        <section aria-labelledby="certifications-heading" className="bg-plum px-4 py-24 text-plum-foreground">
+          <div className="mx-auto max-w-5xl text-center">
+            <h2 id="certifications-heading" className="font-heading text-2xl font-bold text-plum-foreground md:text-3xl">
               Certificaciones
             </h2>
             <div className="mt-12 flex flex-wrap justify-center gap-x-10 gap-y-10">
               {doctor.certifications.map((cert, i) => (
-                <CertificationMedal key={`c-${i}`} name={cert.name} institution={cert.institution} year={cert.year} logoSrc={cert.logo} />
+                <CertificationMedal
+                  key={`c-${i}`}
+                  name={cert.name}
+                  institution={cert.institution}
+                  year={cert.year}
+                  logoSrc={cert.logo}
+                  logoTone={cert.logoTone}
+                  inverted
+                />
               ))}
             </div>
+
+            {((doctor.competencies && doctor.competencies.length > 0) ||
+              (doctor.skills && doctor.skills.length > 0)) && (
+              <div className="mt-16 grid gap-8 border-t border-plum-foreground/15 pt-14 text-left md:grid-cols-[1.35fr_1fr]">
+                {doctor.competencies && doctor.competencies.length > 0 && (
+                  <div>
+                    <div className="flex items-center gap-2.5">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary/20 text-primary">
+                        <Award className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      <h3 className="font-heading text-xl font-bold text-plum-foreground">Competencias</h3>
+                    </div>
+                    <ul className="mt-5 space-y-3">
+                      {doctor.competencies.map((comp, i) => (
+                        <li
+                          key={i}
+                          className="rounded-2xl border border-plum-foreground/15 bg-plum-foreground/[0.06] px-5 py-4"
+                        >
+                          <p className="text-sm font-semibold text-plum-foreground">{comp.title}</p>
+                          <p className="mt-1 text-xs font-medium text-primary">{comp.institution}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {doctor.skills && doctor.skills.length > 0 && (
+                  <div>
+                    <div className="flex items-center gap-2.5">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/20 text-accent">
+                        <Stethoscope className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      <h3 className="font-heading text-xl font-bold text-plum-foreground">Habilidades</h3>
+                    </div>
+                    <ul className="mt-5 space-y-3">
+                      {doctor.skills.map((skill, i) => (
+                        <li
+                          key={i}
+                          className="flex items-start gap-3 rounded-2xl border border-primary/25 bg-plum-foreground/[0.06] px-5 py-4"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-secondary" aria-hidden="true" />
+                          <span className="text-sm font-medium text-plum-foreground">{skill}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
         </section>
       )}
 
-      <section aria-labelledby="diseases-heading" className="px-4 py-20">
+      <section aria-labelledby="diseases-heading" className="overflow-x-clip px-4 py-20">
         <div className="mx-auto max-w-6xl">
           <div className="flex items-end justify-between gap-4">
             <h2 id="diseases-heading" className="font-heading text-2xl font-bold text-foreground md:text-3xl">
@@ -137,7 +237,7 @@ export default function Home() {
           </div>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {diseases.slice(0, 6).map((disease, i) => (
-              <article key={disease.id} className="group overflow-hidden rounded-[1.75rem] border border-border bg-background">
+              <DiseaseCurtainCard key={disease.id} index={i}>
                 <CardImageHeader src={disease.image} alt={disease.name} badge={i + 1} />
                 <div className="p-5">
                   <h3 className="font-heading font-semibold text-foreground">{disease.name}</h3>
@@ -149,16 +249,16 @@ export default function Home() {
                     Ver guía médica
                   </Link>
                 </div>
-              </article>
+              </DiseaseCurtainCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="services-heading" className="bg-surface px-4 py-20">
+      <section aria-labelledby="services-heading" className="bg-plum px-4 py-20 text-plum-foreground">
         <div className="mx-auto max-w-6xl">
           <div className="flex items-end justify-between gap-4">
-            <h2 id="services-heading" className="font-heading text-2xl font-bold text-foreground md:text-3xl">
+            <h2 id="services-heading" className="font-heading text-2xl font-bold text-plum-foreground md:text-3xl">
               Servicios
             </h2>
             <Link href="/servicios" className="shrink-0 text-sm font-semibold text-primary hover:underline">
@@ -169,15 +269,15 @@ export default function Home() {
             {services.map((service, i) => (
               <article
                 key={service.id}
-                className="group w-72 shrink-0 overflow-hidden rounded-[1.75rem] border border-border bg-background"
+                className="group w-72 shrink-0 overflow-hidden rounded-[1.75rem] border border-plum-foreground/15 bg-plum-foreground/[0.06]"
               >
                 <CardImageHeader src={service.image} alt={service.name} badge={i + 1} />
                 <div className="p-5">
-                  <h3 className="font-heading font-semibold text-foreground">{service.name}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{service.description.slice(0, 90)}…</p>
+                  <h3 className="font-heading font-semibold text-plum-foreground">{service.name}</h3>
+                  <p className="mt-2 text-sm text-plum-foreground/75">{service.description.slice(0, 90)}…</p>
                   <Link
                     href={`/servicios/${service.slug}`}
-                    className="mt-4 flex items-center justify-between rounded-2xl bg-secondary px-6 py-3.5 text-sm font-medium text-secondary-foreground"
+                    className="mt-4 flex items-center justify-between rounded-2xl bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
                   >
                     Ver ficha
                   </Link>
@@ -216,12 +316,12 @@ export default function Home() {
           compartida con otros sitios del proyecto, y sin reusar
           `.petal-card` (ya es la forma de las tarjetas de catálogo de este
           mismo sitio) — AGENTS.md §1, hallazgo 2026-11-24. */}
-      <section aria-labelledby="price-heading" className="bg-surface px-4 py-20">
+      <section aria-labelledby="price-heading" className="bg-background px-4 py-20">
         <div className="mx-auto max-w-4xl">
           <h2 id="price-heading" className="font-heading text-center text-2xl font-bold text-foreground md:text-3xl">
             Precio de Consulta
           </h2>
-          <div className="mt-10 grid overflow-hidden rounded-[2rem] border border-border bg-background md:grid-cols-2">
+          <div className="mt-10 grid overflow-hidden rounded-[2rem] border border-border bg-surface shadow-sm md:grid-cols-2">
             <div className="p-8 text-center md:text-left">
               <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Consulta general</p>
               <p className="font-heading mt-2 text-4xl font-bold text-primary">${doctor.consultationPrice} MXN</p>
@@ -231,7 +331,7 @@ export default function Home() {
                   return (
                     <span
                       key={method}
-                      className="flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-foreground"
+                      className="flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm font-medium text-foreground"
                     >
                       <Icon className="h-4 w-4 text-primary" aria-hidden="true" />
                       {method}
@@ -243,16 +343,16 @@ export default function Home() {
 
             {doctor.promotion && (
               <div
-                className="relative bg-accent/10 p-8 text-center md:text-left"
+                className="relative bg-plum p-8 text-center text-plum-foreground md:text-left"
                 style={{ clipPath: "polygon(6% 0, 100% 0, 100% 100%, 0 100%)" }}
               >
-                <p className="text-xs font-bold uppercase tracking-wide text-accent">Promoción vigente</p>
-                <p className="font-heading mt-2 text-xl font-bold text-foreground">{doctor.promotion.title}</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-secondary">Promoción vigente</p>
+                <p className="font-heading mt-2 text-xl font-bold text-plum-foreground">{doctor.promotion.title}</p>
                 <div className="mt-4 flex items-center justify-center gap-4 md:justify-start">
-                  <span className="text-lg text-muted-foreground line-through">
+                  <span className="text-lg text-plum-foreground/60 line-through">
                     ${doctor.promotion.originalPrice.toLocaleString("es-MX")} MXN
                   </span>
-                  <span className="font-heading text-3xl font-bold text-accent">
+                  <span className="font-heading text-3xl font-bold text-primary">
                     ${doctor.promotion.promoPrice.toLocaleString("es-MX")} MXN
                   </span>
                 </div>
@@ -262,26 +362,25 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA final: banda con degradado cálido propio de la paleta y el
-          motivo de "flujo" del Hero repitiéndose aquí a baja opacidad, en
-          vez de los 2 círculos difuminados en esquinas opuestas
-          compartidos con otros sitios del proyecto. */}
-      <section aria-labelledby="cta-heading" className="relative overflow-hidden bg-gradient-to-br from-primary/10 via-background to-accent/10 px-4 py-24 text-center">
+      {/* CTA final: banda con degradado cálido propio de la paleta y tarjeta
+          central en morado oscuro (`bg-plum`) alternando con el lila de fondo
+          para dar contraste limpio antes del Footer. */}
+      <section aria-labelledby="cta-heading" className="relative overflow-hidden bg-gradient-to-br from-primary/15 via-surface to-accent/10 px-4 py-24 text-center">
         <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-1/2 -scale-x-100 opacity-[0.18]">
           <HeroFlowMotif />
         </div>
         <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 w-1/2 opacity-[0.1]">
           <HeroFlowMotif />
         </div>
-        <div className="relative mx-auto max-w-2xl rounded-[2.5rem] border border-primary/15 bg-background/70 px-6 py-12 shadow-sm backdrop-blur-sm sm:px-12">
-          <span className="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary">
+        <div className="relative mx-auto max-w-2xl rounded-[2.5rem] border border-primary/30 bg-plum px-6 py-12 text-plum-foreground shadow-xl sm:px-12">
+          <span className="inline-block rounded-full bg-primary/20 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary">
             Agenda tu consulta
           </span>
-          <h2 id="cta-heading" className="font-heading mt-4 text-2xl font-bold text-foreground md:text-3xl">
+          <h2 id="cta-heading" className="font-heading mt-4 text-2xl font-bold text-plum-foreground md:text-3xl">
             Da el siguiente paso en tu salud
           </h2>
-          <p className="mt-3 text-muted-foreground">
-            {doctor.title} {doctor.name} te acompaña en urología ginecológica, ginecología y obstetricia, con
+          <p className="mt-3 text-plum-foreground/80">
+            {doctor.title} {doctor.name} te acompaña en padecimientos de uroginecología y ginecología, con
             diagnósticos claros y un plan de tratamiento real.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -296,7 +395,7 @@ export default function Home() {
             </a>
             <a
               href={`tel:${doctor.phone}`}
-              className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-8 py-4 font-semibold text-primary"
+              className="inline-flex items-center gap-2 rounded-full border border-plum-foreground/30 px-8 py-4 font-semibold text-plum-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Phone className="h-5 w-5" aria-hidden="true" />
               Llamar al consultorio

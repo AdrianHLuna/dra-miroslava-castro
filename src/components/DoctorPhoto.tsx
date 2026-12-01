@@ -54,8 +54,8 @@ export default function DoctorPhoto({
         </div>
       )}
       {showTag && doctor.subspecialty && (
-        <div className="absolute -bottom-4 left-1/2 w-[85%] -translate-x-1/2 rounded-2xl border border-border bg-background px-4 py-2.5 text-center shadow-lg">
-          <p className="text-xs font-semibold text-primary">{doctor.subspecialty}</p>
+        <div className="absolute -bottom-4 left-1/2 w-[85%] -translate-x-1/2 rounded-2xl border border-primary/40 bg-plum px-4 py-2.5 text-center shadow-lg">
+          <p className="text-xs font-semibold text-plum-foreground">{doctor.subspecialty}</p>
         </div>
       )}
     </div>

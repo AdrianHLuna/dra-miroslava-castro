@@ -23,6 +23,7 @@ const CertificationSchema = z.object({
   name: z.string(),
   institution: z.string(),
   logo: z.string().optional(),
+  logoTone: z.enum(["light", "dark"]).optional(),
   year: z.string().optional(),
 });
 
@@ -100,6 +101,15 @@ export const DoctorProfileSchema = z.object({
   stats: z.array(z.object({ label: z.string(), value: z.string() })).optional(),
   certifications: z.array(CertificationSchema),
   education: z.array(EducationSchema),
+  competencies: z
+    .array(
+      z.object({
+        title: z.string(),
+        institution: z.string(),
+      })
+    )
+    .optional(),
+  skills: z.array(z.string()).optional(),
   testimonials: z.array(TestimonialSchema).optional(),
   videos: z.array(VideoSchema).optional(),
   sameAs: z.array(z.string().url()).optional(),

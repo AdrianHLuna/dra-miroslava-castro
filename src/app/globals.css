@@ -25,6 +25,8 @@
   --background: oklch(0.985 0.006 320); /* blanco cálido con tinte lila, no blanco puro */
   --surface: oklch(0.96 0.012 330); /* lila-crema muy suave para secciones alternas */
   --foreground: oklch(0.21 0.045 320); /* plum muy oscuro, no negro neutro */
+  --plum: oklch(0.21 0.045 320); /* morado oscuro/plum de marca para secciones alternas con el lila */
+  --plum-foreground: oklch(0.985 0.006 320);
   --muted: oklch(0.95 0.01 300);
   --muted-foreground: oklch(0.47 0.03 300);
   --border: oklch(0.89 0.018 310);
@@ -45,6 +47,8 @@
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-foreground: var(--foreground);
+  --color-plum: var(--plum);
+  --color-plum-foreground: var(--plum-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
@@ -134,3 +138,4 @@ h1, h2, h3, h4 {
   border-radius: 2rem;
   box-shadow: 0 18px 40px -22px color-mix(in oklch, var(--foreground) 35%, transparent);
 }
+  

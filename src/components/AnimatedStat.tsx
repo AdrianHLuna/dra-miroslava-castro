@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 interface AnimatedStatProps {
   value: string;
   label: string;
+  inverted?: boolean;
 }
 
 /**
@@ -12,7 +13,7 @@ interface AnimatedStatProps {
  * el valor contiene un número real. Valores "—" (dato pendiente, nunca
  * fabricado) se muestran estáticos, sin animar. Respeta prefers-reduced-motion.
  */
-export default function AnimatedStat({ value, label }: AnimatedStatProps) {
+export default function AnimatedStat({ value, label, inverted = false }: AnimatedStatProps) {
   const ref = useRef<HTMLParagraphElement>(null);
   const numericMatch = value.match(/\d[\d,]*/);
   const numericValue = numericMatch ? parseInt(numericMatch[0].replace(/,/g, ""), 10) : null;
@@ -52,11 +53,22 @@ export default function AnimatedStat({ value, label }: AnimatedStatProps) {
   }, [numericValue]);
 
   return (
-    <p ref={ref} className="font-heading text-3xl font-bold text-foreground md:text-4xl">
+    <p
+      ref={ref}
+      className={`font-heading text-3xl font-bold md:text-4xl ${
+        inverted ? "text-plum-foreground" : "text-foreground"
+      }`}
+    >
       {prefix}
       {display}
       {suffix}
-      <span className="mt-1 block text-sm font-medium text-muted-foreground">{label}</span>
+      <span
+        className={`mt-1 block text-sm font-medium ${
+          inverted ? "text-primary" : "text-muted-foreground"
+        }`}
+      >
+        {label}
+      </span>
     </p>
   );
 }

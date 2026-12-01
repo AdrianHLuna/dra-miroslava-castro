@@ -3,23 +3,28 @@ import type { Metadata } from "next";
 import { diseases } from "@/data";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CardImageHeader from "@/components/CardImageHeader";
+import DiseaseCurtainCard from "@/components/DiseaseCurtainCard";
 
 export const metadata: Metadata = {
   title: "Enfermedades que Atendemos",
-  description: "Catálogo de enfermedades de urología ginecológica, ginecología y obstetricia atendidas en consulta.",
+  description: "Catálogo de padecimientos de uroginecología y ginecología atendidos en consulta.",
   alternates: { canonical: "/enfermedades" },
 };
 
 export default function EnfermedadesPage() {
   return (
-    <main className="mx-auto max-w-6xl px-4">
-      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Enfermedades" }]} />
-      <header className="mb-8 pt-4">
-        <h1 className="font-heading text-3xl font-bold text-foreground">Enfermedades que Atendemos</h1>
-      </header>
-      <div className="grid gap-6 pb-16 sm:grid-cols-2 lg:grid-cols-3">
+    <main>
+      <div className="bg-plum text-plum-foreground">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-2">
+          <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Enfermedades" }]} isDark />
+          <header className="mt-2 px-4">
+            <h1 className="font-heading text-3xl font-bold text-plum-foreground">Enfermedades que Atendemos</h1>
+          </header>
+        </div>
+      </div>
+      <div className="mx-auto grid max-w-6xl gap-6 overflow-x-clip px-4 py-12 pb-16 sm:grid-cols-2 lg:grid-cols-3">
         {diseases.map((disease, i) => (
-          <article key={disease.id} className="group overflow-hidden rounded-[1.75rem] border border-border bg-background">
+          <DiseaseCurtainCard key={disease.id} index={i}>
             <CardImageHeader src={disease.image} alt={disease.name} badge={i + 1} />
             <div className="p-5">
               <h2 className="font-heading font-semibold text-foreground">{disease.name}</h2>
@@ -31,7 +36,7 @@ export default function EnfermedadesPage() {
                 Ver Guía Médica
               </Link>
             </div>
-          </article>
+          </DiseaseCurtainCard>
         ))}
       </div>
     </main>

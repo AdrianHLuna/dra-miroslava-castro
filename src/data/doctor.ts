@@ -3,8 +3,8 @@ import type { DoctorProfile } from "@/types/schema";
 export const doctor: DoctorProfile = {
   name: "Miroslava Castro",
   title: "Dra.",
-  specialty: "Urología Ginecológica y Obstetricia",
-  specialistTitle: "Médico Ginecoobstetra",
+  specialty: "Urología Ginecológica y Ginecología",
+  specialistTitle: "Médico Ginecóloga",
   subspecialty: "Urología Ginecológica",
   cedula: "7933154",
   cedulaEspecialidad: "10775334",
@@ -35,7 +35,7 @@ export const doctor: DoctorProfile = {
   acceptingNewPatients: true,
   photo: "/images/hero.jpg",
   bio:
-    "La Dra. Miroslava Castro es médico ginecoobstetra con subespecialidad en Urología Ginecológica, enfocada en el diagnóstico y tratamiento de los trastornos del piso pélvico y las vías urinarias en la mujer, además de la atención integral de la salud ginecológica y obstétrica. A lo largo de su práctica clínica en la Ciudad de México ha atendido a más de 10,000 pacientes y realizado más de 5,000 procedimientos y cirugías, con más de 10 años de experiencia. Su consulta combina el seguimiento ginecológico y obstétrico habitual —desde el control del embarazo hasta la prevención oncológica— con el manejo especializado de condiciones que suelen pasar desapercibidas o se viven con pena, como la incontinencia urinaria, el prolapso de órganos pélvicos o la vejiga hiperactiva.",
+    "Experta Cirujana reconstructiva vaginal y Cirujana de mínima invasión, con una trayectoria impresionante y gran experiencia en casos de alta complejidad, con resultados satisfactorios en más de 10,000 mujeres que han confiado en su experiencia para operarse o atenderse con ella.",
   philosophy:
     "La salud urológica y ginecológica de una mujer no debería ser un tema incómodo ni postergado: cada consulta busca dar un diagnóstico claro y un plan de tratamiento real, con la confianza y el tiempo que cada etapa de la vida de la paciente requiere.",
   experience: [],
@@ -57,6 +57,37 @@ export const doctor: DoctorProfile = {
       // Logo oficial real descargado de cmug.mx (AGENTS.md §6).
       logo: "/institution-logos/cmug.png",
     },
+    {
+      name: "Miembro de la Sociedad de Urología Ginecológica",
+      institution: "Sociedad Mexicana de Urología Ginecológica (SMUG)",
+      logo: "/institution-logos/smug.png",
+      logoTone: "light",
+    },
+    {
+      name: "Miembro de la Federación Mexicana de Colegios de Obstetricia y Ginecología",
+      institution: "FEMECOG",
+      logo: "/institution-logos/femecog.png",
+      logoTone: "light",
+    },
+  ],
+  competencies: [
+    {
+      title: "Diplomada en Láser del tracto genital inferior y ginecología estética",
+      institution: "American Board of Laser Surgery",
+    },
+    {
+      title: "Diplomada en Menopausia",
+      institution: "Universidad La Salle",
+    },
+    {
+      title: "Diplomada en Colposcopia",
+      institution: "Universidad La Salle",
+    },
+  ],
+  skills: [
+    "Cirugía de mínima invasión: Laparoscopia, Histeroscopia",
+    "Cirugía Vaginal",
+    "Cirugía Abierta",
   ],
   // El intake no especifica la institución de ninguna de las 2 cédulas —
   // se deja vacío en vez de inventar una universidad (AGENTS.md, "nunca

@@ -2,143 +2,357 @@ import type { MedicalCondition } from "@/types/schema";
 
 export const diseases: MedicalCondition[] = [
   {
-    id: "d-osteoporosis",
-    slug: "osteoporosis",
-    name: "Osteoporosis",
-    technicalName: "Osteoporosis Posmenopáusica",
-    colloquialNames: ["huesos frágiles", "huesos débiles"],
+    id: "d-prolapso-de-organos-pelvicos",
+    slug: "prolapso-de-organos-pelvicos",
+    name: "Prolapso de Órganos Pélvicos",
+    technicalName: "Prolapso de Órganos Pélvicos (POP)",
+    colloquialNames: ["caída de la matriz", "matriz caída", "vejiga caída"],
     description:
-      "La osteoporosis es una pérdida progresiva de densidad y calidad del hueso que lo vuelve más frágil y propenso a fracturas, incluso ante caídas o golpes leves. En la mujer, el riesgo aumenta de forma importante después de la menopausia, cuando la caída de estrógeno acelera la pérdida de masa ósea. Suele avanzar de forma silenciosa durante años, sin dolor ni síntomas evidentes, hasta que una fractura —frecuentemente de cadera, muñeca o columna— revela el problema.",
+      "El prolapso de órganos pélvicos ocurre cuando los músculos y ligamentos del piso pélvico se debilitan, permitiendo que la vejiga, el útero o el recto desciendan hacia la vagina o sobresalgan de ella. Además de la sensación de peso o bulto vaginal, en algunos casos puede acompañarse de dificultad para vaciar por completo la vejiga o de debilidad del esfínter con incontinencia fecal o anal asociada.",
     symptoms: [
-      "Habitualmente no da síntomas en etapas tempranas",
-      "Dolor de espalda por fracturas vertebrales no diagnosticadas",
-      "Pérdida de estatura con el tiempo",
-      "Postura encorvada",
-      "Fracturas con traumatismos mínimos",
+      "Sensación de presión o peso en la pelvis",
+      "Sensación de un bulto o abultamiento vaginal",
+      "Molestia que empeora al estar de pie mucho tiempo",
+      "Dificultad para vaciar completamente la vejiga o el recto",
+      "En casos con debilidad esfinteriana asociada, escape de gases o heces (incontinencia anal)",
     ],
     causes: [
-      "Disminución de estrógeno tras la menopausia",
-      "Baja ingesta de calcio y vitamina D a lo largo de la vida",
-      "Sedentarismo prolongado",
-      "Antecedentes familiares de osteoporosis o fracturas",
+      "Debilidad del piso pélvico tras partos vaginales previos",
+      "Disminución de estrógeno en la menopausia",
+      "Esfuerzo físico crónico (tos crónica, estreñimiento, cargar peso)",
+      "Cirugías pélvicas previas",
     ],
     riskFactors: [
-      "Mujer posmenopáusica",
-      "Menopausia temprana o quirúrgica",
-      "Bajo peso corporal",
-      "Tabaquismo",
-      "Uso prolongado de ciertos tratamientos hormonales o esteroides",
+      "Antecedente de partos vaginales",
+      "Menopausia y edad avanzada",
+      "Obesidad",
+      "Estreñimiento crónico",
     ],
     complications: [
-      "Fracturas de cadera, muñeca o columna",
-      "Pérdida de movilidad e independencia tras una fractura",
-      "Dolor crónico por fracturas vertebrales múltiples",
+      "Dificultad para el vaciamiento vesical o intestinal",
+      "Infecciones urinarias de repetición",
+      "Impacto significativo en la vida sexual y la actividad diaria",
     ],
     treatments: [
-      "Suplementación de calcio y vitamina D según indicación médica",
-      "Ejercicio de fortalecimiento y equilibrio para reducir caídas",
-      "Terapia hormonal cuando está clínicamente indicada en la menopausia",
-      "Vigilancia periódica de la densidad ósea",
+      "Rehabilitación especializada del piso pélvico",
+      "Colocación de pesarios vaginales como manejo conservador sin cirugía",
+      "Cirugía vaginal reconstructiva cuando el prolapso es sintomático o avanzado",
     ],
     faqs: [
       {
-        question: "¿La osteoporosis se relaciona con la menopausia?",
+        question: "¿El prolapso de órganos pélvicos solo ocurre en mujeres mayores?",
         answer:
-          "Sí. La caída de estrógeno que ocurre en la menopausia acelera la pérdida de masa ósea, por lo que la vigilancia de la densidad ósea es parte habitual del seguimiento ginecológico de esta etapa.",
+          "Es más frecuente después de la menopausia, pero también puede presentarse en mujeres más jóvenes con debilidad del piso pélvico o esfuerzo físico crónico.",
       },
       {
-        question: "¿Se puede prevenir la osteoporosis?",
+        question: "¿Siempre se necesita cirugía para corregir el prolapso?",
         answer:
-          "El riesgo se puede reducir con una ingesta adecuada de calcio y vitamina D, ejercicio regular de carga e impacto moderado desde etapas tempranas de la vida, y evitando el tabaquismo.",
+          "No. Los prolapsos leves a moderados suelen manejarse con rehabilitación de piso pélvico o con la colocación de un pesario vaginal; la cirugía vaginal se reserva para casos sintomáticos o avanzados.",
       },
       {
-        question: "¿Cómo se detecta la osteoporosis antes de una fractura?",
+        question: "¿El prolapso puede relacionarse con incontinencia fecal o anal?",
         answer:
-          "Se detecta mediante un estudio de densidad mineral ósea, recomendado de forma rutinaria a partir de la menopausia o antes si existen factores de riesgo adicionales.",
+          "Sí, porque ambos comparten el soporte muscular y nervioso del piso pélvico; la valoración uroginecológica evalúa de forma integral el compartimento anterior, medio y posterior.",
       },
     ],
-    relatedServices: [],
-    relatedSymptoms: [],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/osteoporosis.jpg",
+    relatedServices: [
+      "s-tratamiento-para-prolapso-de-organos-pelvicos",
+      "s-colocacion-de-pesarios",
+      "s-cirugia-vaginal",
+    ],
+    relatedSymptoms: ["sy-presion-pelvica", "sy-disfuncion-del-vaciamiento"],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/prolapso-de-organos-pelvicos.jpg",
     seo: {
-      title: "Osteoporosis en la Mujer | Urología Ginecológica CDMX",
+      title: "Prolapso de Órganos Pélvicos | Uroginecología CDMX",
       description:
-        "La osteoporosis avanza en silencio tras la menopausia. Conoce causas, factores de riesgo y seguimiento con la Dra. Miroslava Castro en CDMX.",
+        "Diagnóstico y tratamiento del prolapso de órganos pélvicos (pesarios y cirugía vaginal) con la Dra. Miroslava Castro en CDMX.",
       keywords: [
-        "osteoporosis en la menopausia",
-        "huesos frágiles mujer CDMX",
-        "densidad ósea ginecólogo",
+        "prolapso de órganos pélvicos",
+        "matriz caída tratamiento",
+        "uroginecología CDMX",
       ],
     },
   },
   {
-    id: "d-infecciones-vaginales",
-    slug: "infecciones-vaginales",
-    name: "Infecciones Vaginales",
-    technicalName: "Vaginitis Infecciosa",
-    colloquialNames: ["infección vaginal", "flujo vaginal anormal"],
+    id: "d-incontinencia-urinaria",
+    slug: "incontinencia-urinaria",
+    name: "Incontinencia Urinaria",
+    technicalName: "Incontinencia Urinaria de Esfuerzo, de Urgencia y Mixta",
+    colloquialNames: ["escape de orina", "pérdidas de orina"],
     description:
-      "Las infecciones vaginales son alteraciones del equilibrio natural de la flora vaginal causadas por hongos, bacterias o parásitos, que provocan molestias como irritación, ardor o cambios en el flujo. Son uno de los motivos de consulta ginecológica más frecuentes y, aunque la mayoría no son graves, requieren un diagnóstico específico porque el tratamiento varía según el microorganismo causante.",
+      "La incontinencia urinaria es la pérdida involuntaria de orina, ya sea al toser, reír o hacer esfuerzo físico (incontinencia de esfuerzo) o precedida de un deseo repentino e impostergable de orinar (incontinencia de urgencia). Es uno de los principales motivos de consulta en uroginecología y cuenta con tratamientos conservadores y quirúrgicos altamente efectivos.",
     symptoms: [
-      "Irritación o ardor vaginal",
-      "Cambios en el color, olor o cantidad del flujo",
-      "Comezón vulvar",
-      "Molestia durante las relaciones sexuales",
-      "Ardor al orinar cuando hay irritación de la zona",
+      "Escape de orina al toser, estornudar o reír",
+      "Escape de orina al realizar ejercicio o cargar objetos",
+      "Necesidad urgente de orinar que no alcanza a contenerse",
+      "Uso frecuente de protectores por pérdidas de orina",
     ],
     causes: [
-      "Crecimiento excesivo de hongos (candidiasis)",
-      "Desequilibrio de la flora bacteriana vaginal (vaginosis bacteriana)",
-      "Infecciones de transmisión sexual",
-      "Uso de antibióticos que alteran la flora vaginal",
+      "Debilidad de los músculos y ligamentos de soporte uretral",
+      "Hiperactividad del músculo detrusor de la vejiga",
+      "Disminución de estrógeno en la menopausia",
+      "Alteraciones funcionales del piso pélvico",
     ],
     riskFactors: [
-      "Embarazo",
-      "Diabetes no controlada",
-      "Uso de ropa húmeda o poco transpirable",
-      "Duchas vaginales o productos de higiene irritantes",
-      "Múltiples parejas sexuales sin protección",
+      "Debilidad del piso pélvico",
+      "Menopausia",
+      "Sobrepeso u obesidad",
+      "Tos crónica o estreñimiento crónico",
     ],
     complications: [
-      "Infección recurrente si no se identifica la causa exacta",
-      "Molestia persistente durante las relaciones sexuales",
-      "Mayor riesgo de complicaciones en el embarazo si no se trata",
+      "Limitación de la actividad física, social y laboral",
+      "Irritación cutánea vulvar o infecciones urinarias asociadas",
+      "Afectación emocional y en la vida íntima",
     ],
     treatments: [
-      "Tratamiento antimicótico o antibiótico según el microorganismo identificado",
-      "Medidas de higiene íntima adecuadas",
-      "Evaluación y tratamiento de la pareja cuando está indicado",
+      "Rehabilitación dirigida del piso pélvico y reeducación vesical",
+      "Manejo médico específico según el tipo de incontinencia",
+      "Procedimientos quirúrgicos mínimamente invasivos cuando el manejo conservador no basta",
     ],
     faqs: [
       {
-        question: "¿Toda infección vaginal es de transmisión sexual?",
+        question: "¿Es normal tener escapes de orina con la edad?",
         answer:
-          "No. Muchas infecciones vaginales, como la candidiasis, se originan por un desequilibrio de la propia flora vaginal y no requieren contacto sexual para presentarse.",
+          "Es frecuente, pero no es algo que deba normalizarse ni resignarse a vivir con ello: un diagnóstico uroginecológico permite elegir un tratamiento específico.",
       },
       {
-        question: "¿Por qué las infecciones vaginales regresan después del tratamiento?",
+        question: "¿Toda incontinencia urinaria se opera?",
         answer:
-          "Cuando una infección se autotrata sin identificar al microorganismo exacto, es común que persista o regrese; un diagnóstico específico permite elegir el tratamiento correcto desde la primera consulta.",
+          "No. La incontinencia de urgencia y muchos casos leves a moderados de esfuerzo mejoran sin cirugía; el estudio en consulta define quién sí se beneficia de un procedimiento.",
       },
       {
-        question: "¿Se puede prevenir una infección vaginal?",
+        question: "¿Qué diferencia hay entre incontinencia de esfuerzo y de urgencia?",
         answer:
-          "Usar ropa interior de algodón, evitar duchas vaginales y productos de higiene perfumados, y mantener la diabetes bajo control cuando aplica, reduce el riesgo de episodios recurrentes.",
+          "La de esfuerzo ocurre al toser, reír o hacer ejercicio por falta de soporte uretral; la de urgencia ocurre tras un deseo súbito de orinar por contracciones involuntarias de la vejiga.",
       },
     ],
-    relatedServices: [],
-    relatedSymptoms: ["sy-irritacion-vaginal"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/infecciones-vaginales.jpg",
+    relatedServices: [
+      "s-tratamiento-para-incontinencia-urinaria",
+      "s-colocacion-de-pesarios",
+      "s-cirugia-vaginal",
+    ],
+    relatedSymptoms: ["sy-necesidad-de-orinar-con-frecuencia"],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/incontinencia-urinaria.jpg",
     seo: {
-      title: "Infecciones Vaginales | Ginecóloga en CDMX",
+      title: "Incontinencia Urinaria en la Mujer | Uroginecología CDMX",
       description:
-        "Irritación, ardor o cambios en el flujo vaginal pueden tener distintas causas. Diagnóstico y tratamiento con la Dra. Miroslava Castro en CDMX.",
+        "Diagnóstico y tratamiento especializado de la incontinencia urinaria femenina con la Dra. Miroslava Castro en CDMX.",
       keywords: [
-        "infección vaginal CDMX",
-        "candidiasis vaginal tratamiento",
-        "ginecóloga infecciones vaginales",
+        "incontinencia urinaria mujer CDMX",
+        "escape de orina tratamiento",
+        "uroginecóloga CDMX",
+      ],
+    },
+  },
+  {
+    id: "d-infecciones-urinarias-recurrentes",
+    slug: "infecciones-urinarias-recurrentes",
+    name: "Infección Urinaria de Repetición",
+    technicalName: "Infección de Vías Urinarias Recurrente",
+    colloquialNames: ["infecciones de orina repetidas", "cistitis recurrente"],
+    description:
+      "Se habla de infección urinaria de repetición cuando se presentan tres o más episodios confirmados en un año, o dos en seis meses. En uroginecología, el objetivo no es solo tratar cada episodio agudo, sino identificar y corregir el factor que favorece que las bacterias vuelvan a colonizar la vejiga, como un vaciamiento vesical incompleto o la sequedad y atrofia urogenital de la menopausia.",
+    symptoms: [
+      "Ardor o dolor al orinar en episodios repetidos",
+      "Necesidad frecuente y urgente de orinar en pequeñas cantidades",
+      "Orina turbia o de olor fuerte",
+      "Molestia o presión suprapúbica durante el episodio",
+    ],
+    causes: [
+      "Anatomía uretral femenina que facilita el ascenso bacteriano",
+      "Disfunción del vaciamiento vesical con orina residual",
+      "Disminución de estrógeno local en la menopausia",
+      "Infecciones asociadas a la actividad sexual",
+    ],
+    riskFactors: [
+      "Menopausia y sequedad urogenital",
+      "Prolapso de órganos pélvicos que dificulta vaciar la vejiga",
+      "Diabetes",
+      "Uso repetido de antibióticos que alteran la flora protectora",
+    ],
+    complications: [
+      "Infección renal (pielonefritis) si no se trata oportunamente",
+      "Resistencia bacteriana por esquemas antibióticos repetidos sin estudio de fondo",
+      "Deterioro de la calidad de vida por recaídas constantes",
+    ],
+    treatments: [
+      "Estudio uroginecológico para descartar orina residual o prolapso",
+      "Restauración del trofismo urogenital en la menopausia cuando está indicado",
+      "Estrategias de prevención no antibiótica y profilaxis dirigida",
+    ],
+    faqs: [
+      {
+        question: "¿Cuándo se considera que una infección urinaria es de repetición?",
+        answer:
+          "Cuando se documentan tres o más episodios en un año o dos en los últimos seis meses; a partir de ahí debe estudiarse la causa de fondo.",
+      },
+      {
+        question: "¿Por qué aumentan las infecciones urinarias en la menopausia?",
+        answer:
+          "La baja de estrógenos modifica el pH y adelgaza la mucosa vaginal y uretral, disminuyendo las defensas locales frente a las bacterias.",
+      },
+      {
+        question: "¿Por qué no basta con repetir el mismo antibiótico?",
+        answer:
+          "Porque repetir antibióticos sin corregir la causa que favorece la infección promueve resistencia bacteriana y hace que los episodios regresen.",
+      },
+    ],
+    relatedServices: ["s-tratamiento-para-menopausia", "s-ecografia"],
+    relatedSymptoms: [
+      "sy-dolor-al-orinar",
+      "sy-necesidad-de-orinar-con-frecuencia",
+      "sy-disfuncion-del-vaciamiento",
+      "sy-sequedad-vaginal",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/infecciones-urinarias-recurrentes.jpg",
+    seo: {
+      title: "Infección Urinaria de Repetición | Uroginecología CDMX",
+      description:
+        "Estudio y prevención de infecciones urinarias recurrentes en la mujer con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: [
+        "infección urinaria de repetición",
+        "infecciones urinarias recurrentes mujer",
+        "uroginecología CDMX",
+      ],
+    },
+  },
+  {
+    id: "d-vejiga-hiperactiva",
+    slug: "vejiga-hiperactiva",
+    name: "Vejiga Hiperactiva",
+    technicalName: "Síndrome de Vejiga Hiperactiva",
+    colloquialNames: ["urgencia urinaria", "vejiga nerviosa"],
+    description:
+      "La vejiga hiperactiva se caracteriza por un deseo repentino e intenso de orinar (urgencia miccional) difícil de posponer, acompañado de un aumento en la frecuencia de las micciones durante el día y despertares nocturnos para orinar (nocturia), con o sin escapes de orina, en ausencia de una infección urinaria activa.",
+    symptoms: [
+      "Urgencia repentina e intensa para orinar",
+      "Necesidad de ir al baño muchas veces durante el día",
+      "Despertar dos o más veces en la noche para orinar",
+      "Escape involuntario de orina precedido por urgencia",
+    ],
+    causes: [
+      "Contracciones involuntarias del músculo detrusor de la vejiga",
+      "Hipersensibilidad de la pared vesical",
+      "Cambios hormonales y urogenitales de la menopausia",
+    ],
+    riskFactors: [
+      "Menopausia y edad",
+      "Consumo elevado de irritantes vesicales (cafeína, bebidas carbonatadas)",
+      "Sobrepeso",
+    ],
+    complications: [
+      "Fragmentación del sueño y fatiga por despertares nocturnos",
+      "Limitación para salir o viajar por temor a no encontrar baño",
+      "Incontinencia urinaria de urgencia persistente",
+    ],
+    treatments: [
+      "Reeducación vesical y ajuste de hábitos de ingesta de líquidos",
+      "Rehabilitación del piso pélvico para inhibir el reflejo de urgencia",
+      "Tratamiento médico específico para modular las contracciones vesicales",
+    ],
+    faqs: [
+      {
+        question: "¿La vejiga hiperactiva es una infección de orina?",
+        answer:
+          "No. Es un trastorno funcional del llenado vesical en el que los estudios de orina descartan infección, por lo que no mejora con antibióticos.",
+      },
+      {
+        question: "¿Dejar de tomar agua soluciona la vejiga hiperactiva?",
+        answer:
+          "No; concentrar demasiado la orina irrita aún más la mucosa vesical. El manejo incluye distribuir adecuadamente los líquidos y entrenar la vejiga.",
+      },
+      {
+        question: "¿Tiene tratamiento la vejiga hiperactiva?",
+        answer:
+          "Sí. La combinación de reeducación vesical, fisioterapia de piso pélvico y tratamiento médico logra controlar la urgencia en la gran mayoría de las pacientes.",
+      },
+    ],
+    relatedServices: ["s-tratamiento-para-incontinencia-urinaria"],
+    relatedSymptoms: ["sy-necesidad-de-orinar-con-frecuencia"],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/vejiga-hiperactiva.jpg",
+    seo: {
+      title: "Vejiga Hiperactiva | Uroginecología en CDMX",
+      description:
+        "Diagnóstico y tratamiento de urgencia y frecuencia urinaria por vejiga hiperactiva con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "vejiga hiperactiva tratamiento",
+        "urgencia urinaria mujer",
+        "uroginecología CDMX",
+      ],
+    },
+  },
+  {
+    id: "d-disfuncion-de-piso-pelvico-y-vaginismo",
+    slug: "disfuncion-de-piso-pelvico-y-vaginismo",
+    name: "Hipertonía de Piso Pélvico y Vaginismo",
+    technicalName: "Disfunción Muscular Hipertónica del Piso Pélvico y Vaginismo",
+    colloquialNames: ["contractura de piso pélvico", "vaginismo", "dolor a la penetración"],
+    description:
+      "No todos los trastornos del piso pélvico se deben a debilidad: en la hipertonía de piso pélvico y el vaginismo, los músculos se mantienen excesivamente contraídos o presentan espasmos involuntarios. Esto provoca dolor durante las relaciones sexuales (dispareunia), imposibilidad o dolor en la penetración o en la exploración ginecológica, dolor pélvico crónico y dificultad para relajar el esfínter al orinar (disfunción del vaciamiento).",
+    symptoms: [
+      "Dolor o ardor durante las relaciones sexuales (dispareunia)",
+      "Espasmo o cierre involuntario que dificulta o impide la penetración (vaginismo)",
+      "Chorro urinario lento o sensación de no vaciar por completo la vejiga",
+      "Sensación constante de tensión o dolor profundo en la pelvis",
+    ],
+    causes: [
+      "Hipertonía o puntos gatillo miofasciales en la musculatura del piso pélvico",
+      "Respuesta refleja protectora ante dolor previo (infecciones, sequedad o cicatrices)",
+      "Tensión muscular crónica asociada a dolor pélvico como endometriosis",
+    ],
+    riskFactors: [
+      "Antecedente de dolor pélvico crónico o infecciones vulvovaginales repetidas",
+      "Sequedad vaginal no tratada",
+      "Cicatrices perineales o cirugía pélvica previa",
+    ],
+    complications: [
+      "Evitación de la vida sexual e impacto en la relación de pareja",
+      "Imposibilidad para realizar revisiones ginecológicas como el Papanicolau",
+      "Disfunción del vaciamiento vesical e infecciones urinarias asociadas",
+    ],
+    treatments: [
+      "Rehabilitación de piso pélvico enfocada en relajación y liberación miofascial (no ejercicios de Kegel de fortalecimiento)",
+      "Terapia gradual con dilatadores vaginales bajo guía médica",
+      "Tratamiento de factores locales desencadenantes como sequedad o inflamación vulvar",
+    ],
+    faqs: [
+      {
+        question: "¿Si tengo hipertonía de piso pélvico debo hacer ejercicios de Kegel?",
+        answer:
+          "No. En un piso pélvico hipertónico apretar más empeora el dolor; el tratamiento consiste precisamente en aprender a relajar y liberar la musculatura contraída.",
+      },
+      {
+        question: "¿El vaginismo y la dispareunia tienen solución médica?",
+        answer:
+          "Sí. Con un abordaje uroginecológico respetuoso, rehabilitación de relajación pélvica y manejo progresivo, la mayoría de las pacientes recupera una función sin dolor.",
+      },
+      {
+        question: "¿Por qué la hipertonía del piso pélvico afecta la forma de orinar?",
+        answer:
+          "Porque para vaciar la vejiga el piso pélvico debe relajarse; si está contraído de forma permanente, el chorro se vuelve lento o intermitente y queda orina residual.",
+      },
+    ],
+    relatedServices: ["s-check-up-ginecologico", "s-rejuvenecimiento-vaginal"],
+    relatedSymptoms: [
+      "sy-dispareunia",
+      "sy-disfuncion-del-vaciamiento",
+      "sy-presion-pelvica",
+      "sy-deseo-sexual-disminuido",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/disfuncion-de-piso-pelvico-y-vaginismo.jpg",
+    seo: {
+      title: "Hipertonía de Piso Pélvico y Vaginismo | CDMX",
+      description:
+        "Diagnóstico y tratamiento de hipertonía de piso pélvico, vaginismo y dispareunia con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: [
+        "hipertonía de piso pélvico",
+        "vaginismo tratamiento CDMX",
+        "dispareunia uroginecología",
       ],
     },
   },
@@ -146,134 +360,203 @@ export const diseases: MedicalCondition[] = [
     id: "d-menopausia",
     slug: "menopausia",
     name: "Menopausia",
-    technicalName: "Climaterio y Menopausia",
-    colloquialNames: ["cambio de vida"],
+    technicalName: "Climaterio, Menopausia y Síndrome Genitourinario",
+    colloquialNames: ["climaterio", "cambio de vida"],
     description:
-      "La menopausia es el cese definitivo de la menstruación, resultado de la disminución natural de la función ovárica, y se confirma tras 12 meses sin periodos menstruales. La etapa de transición previa, el climaterio, puede traer bochornos, cambios de ánimo e irregularidades menstruales durante varios años. No es una enfermedad, pero sí una etapa que se beneficia de acompañamiento médico para manejar sus síntomas y vigilar riesgos asociados como la osteoporosis.",
+      "La menopausia es la etapa que inicia tras 12 meses consecutivos sin menstruación por la disminución natural de estrógenos. Además de bochornos y cambios en el sueño o el ánimo, la baja hormonal impacta directamente el área uroginecológica: produce sequedad vaginal, dolor en las relaciones sexuales, deseo sexual disminuido y mayor propensión a urgencia e infecciones urinarias.",
     symptoms: [
       "Bochornos y sudoración nocturna",
-      "Ciclos menstruales irregulares previos al cese total",
-      "Alteraciones del estado de ánimo",
-      "Sequedad vaginal",
-      "Fatiga y alteraciones del sueño",
+      "Sequedad vaginal y molestia en las relaciones sexuales",
+      "Deseo sexual disminuido",
+      "Urgencia urinaria o infecciones urinarias más frecuentes",
+      "Alteraciones del sueño, fatiga y cambios en el estado de ánimo",
     ],
     causes: [
-      "Disminución natural de la función ovárica relacionada con la edad",
+      "Disminución fisiológica de la producción de estrógenos y progesterona",
       "Menopausia quirúrgica tras la extirpación de ambos ovarios",
-      "Tratamientos oncológicos que afectan la función ovárica",
     ],
     riskFactors: [
       "Edad entre 45 y 55 años",
       "Antecedente familiar de menopausia temprana",
       "Tabaquismo",
-      "Cirugía previa de ovarios",
     ],
     complications: [
-      "Osteoporosis por la caída de estrógeno",
-      "Mayor riesgo cardiovascular tras la menopausia",
-      "Sequedad vaginal e incomodidad en las relaciones sexuales",
+      "Atrofia urogenital progresiva con sequedad y dispareunia",
+      "Pérdida acelerada de densidad mineral ósea",
+      "Aumento del riesgo cardiovascular posmenopáusico",
     ],
     treatments: [
-      "Terapia hormonal cuando está clínicamente indicada",
-      "Manejo no hormonal de bochornos cuando la terapia hormonal no es candidata",
-      "Vigilancia de densidad ósea y salud cardiovascular",
-      "Tratamiento local para la sequedad vaginal",
+      "Terapia hormonal sistémica o local individualizada cuando está indicada",
+      "Opciones no hormonales y rejuvenecimiento vaginal para sequedad y atrofia",
+      "Abordaje integral del deseo sexual disminuido y la salud ósea",
     ],
     faqs: [
       {
-        question: "¿A qué edad llega la menopausia?",
+        question: "¿La sequedad vaginal y la baja de deseo sexual son parte de la menopausia?",
         answer:
-          "La mayoría de las mujeres la alcanza entre los 45 y 55 años, aunque puede variar por factores genéticos, cirugías previas o tratamientos médicos.",
+          "Sí, forman parte del síndrome genitourinario de la menopausia y de los cambios hormonales de esta etapa, y cuentan con tratamientos locales y funcionales efectivos.",
       },
       {
-        question: "¿Los bochornos duran para siempre?",
+        question: "¿Todas las mujeres pueden usar terapia hormonal?",
         answer:
-          "No necesariamente. Su duración varía de mujer a mujer, pero existen tratamientos —hormonales y no hormonales— que ayudan a reducir su frecuencia e intensidad mientras la transición ocurre.",
+          "La indicación se personaliza según la edad, el tiempo desde la última menstruación y los antecedentes médicos; para quienes no son candidatas existen alternativas no hormonales.",
       },
       {
-        question: "¿Es necesaria la terapia hormonal en la menopausia?",
+        question: "¿Cuándo conviene acudir a consulta por menopausia?",
         answer:
-          "No en todos los casos. La decisión depende de los síntomas, los antecedentes de salud de cada paciente y una valoración individual de riesgos y beneficios con el ginecólogo.",
+          "Desde que inician las irregularidades del ciclo, los bochornos o la sequedad vaginal (perimenopausia), sin necesidad de esperar a cumplir un año sin menstruación.",
       },
     ],
-    relatedServices: ["s-tratamiento-para-menopausia"],
-    relatedSymptoms: ["sy-bochornos", "sy-alteraciones-en-el-estado-de-animo", "sy-falta-de-menstruacion", "sy-fatiga"],
-    lastReviewed: "2026-11-23",
+    relatedServices: [
+      "s-tratamiento-para-menopausia",
+      "s-rejuvenecimiento-vaginal",
+      "s-check-up-ginecologico",
+    ],
+    relatedSymptoms: [
+      "sy-bochornos",
+      "sy-sequedad-vaginal",
+      "sy-deseo-sexual-disminuido",
+      "sy-dispareunia",
+    ],
+    lastReviewed: "2026-11-30",
     image: "/images/diseases/menopausia.jpg",
     seo: {
-      title: "Menopausia: Síntomas y Tratamiento | CDMX",
+      title: "Menopausia y Síndrome Genitourinario | Ginecóloga CDMX",
       description:
-        "Bochornos, cambios de ánimo e irregularidad menstrual son parte de la menopausia. Acompañamiento médico con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["menopausia síntomas", "bochornos tratamiento CDMX", "ginecóloga menopausia"],
+        "Tratamiento integral de la menopausia, bochornos, sequedad vaginal y deseo sexual disminuido con la Dra. Miroslava Castro en CDMX.",
+      keywords: ["menopausia tratamiento CDMX", "sequedad vaginal menopausia", "ginecóloga menopausia"],
     },
   },
   {
-    id: "d-incontinencia-urinaria",
-    slug: "incontinencia-urinaria",
-    name: "Incontinencia Urinaria",
-    technicalName: "Incontinencia Urinaria de Esfuerzo y de Urgencia",
-    colloquialNames: ["escape de orina", "pérdidas de orina"],
+    id: "d-miomatosis-uterina",
+    slug: "miomatosis-uterina",
+    name: "Miomatosis Uterina",
+    technicalName: "Leiomiomatosis Uterina",
+    colloquialNames: ["miomas", "fibromas uterinos"],
     description:
-      "La incontinencia urinaria es la pérdida involuntaria de orina, ya sea al toser, reír o hacer esfuerzo físico (incontinencia de esfuerzo) o acompañada de una necesidad urgente e incontrolable de orinar (incontinencia de urgencia). Es una de las condiciones de urología ginecológica más frecuentes y, pese a vivirse con pena, tiene tratamientos reales y efectivos que van desde el ejercicio del piso pélvico hasta procedimientos especializados.",
+      "La miomatosis uterina es la presencia de tumores benignos formados por tejido muscular en la pared del útero. Es una de las causas más frecuentes de sangrado uterino anormal, periodos abundantes con coágulos y sensación de presión pélvica o sobre la vejiga.",
     symptoms: [
-      "Escape de orina al toser, estornudar o reír",
-      "Escape de orina al hacer ejercicio o levantar peso",
-      "Necesidad urgente de orinar que no se puede contener",
-      "Necesidad de usar protectores o toallas femeninas por escapes",
+      "Sangrado uterino anormal con periodos muy abundantes o prolongados",
+      "Sangrado o manchado entre periodos",
+      "Sensación de presión o peso en la pelvis",
+      "Aumento de la frecuencia urinaria por compresión sobre la vejiga",
     ],
     causes: [
-      "Debilidad de los músculos del piso pélvico",
-      "Partos vaginales previos",
-      "Disminución de estrógeno en la menopausia",
-      "Cirugías pélvicas previas",
+      "Crecimiento benigno del músculo uterino estimulado por estrógenos y progesterona",
+      "Predisposición genética",
     ],
     riskFactors: [
-      "Múltiples partos vaginales",
-      "Obesidad",
-      "Menopausia",
-      "Tos crónica",
-      "Edad avanzada",
+      "Edad reproductiva (especialmente entre los 30 y 50 años)",
+      "Antecedente familiar de miomas uterinos",
+      "Sobrepeso u obesidad",
     ],
     complications: [
-      "Impacto en la vida social y laboral por temor a los escapes",
-      "Infecciones urinarias recurrentes asociadas",
-      "Aislamiento social cuando no se busca atención",
+      "Anemia por pérdidas menstruales abundantes y sostenidas",
+      "Dolor pélvico y síntomas compresivos urinarios o rectales",
     ],
     treatments: [
-      "Ejercicios de fortalecimiento del piso pélvico (Kegel) dirigidos",
-      "Entrenamiento vesical para la incontinencia de urgencia",
-      "Tratamiento médico específico según el tipo de incontinencia",
-      "Opciones quirúrgicas (slings/mallas) cuando el tratamiento conservador no es suficiente",
+      "Vigilancia por ecografía ginecológica en miomas pequeños y asintomáticos",
+      "Manejo médico para controlar el sangrado uterino anormal",
+      "Cirugía conservadora (miomectomía) o histerectomía abierta o laparoscópica según el caso",
     ],
     faqs: [
       {
-        question: "¿La incontinencia urinaria es normal después de los partos?",
+        question: "¿Los miomas uterinos son cáncer?",
         answer:
-          "Es frecuente, pero no debe considerarse algo que simplemente hay que aceptar: existen tratamientos reales, desde ejercicios dirigidos hasta cirugía, que mejoran significativamente la calidad de vida.",
+          "No. Los miomas son tumores benignos del músculo uterino; la valoración con ecografía ginecológica permite caracterizar su tamaño y localización.",
       },
       {
-        question: "¿Toda incontinencia urinaria se trata igual?",
+        question: "¿Cuándo se recomienda operar los miomas?",
         answer:
-          "No. El tratamiento depende de si la incontinencia es de esfuerzo, de urgencia o mixta, por lo que una valoración urológica-ginecológica específica es necesaria antes de iniciar cualquier tratamiento.",
+          "Cuando provocan sangrado uterino anormal que no cede con manejo médico, anemia, dolor pélvico o compresión sobre órganos vecinos como la vejiga.",
       },
       {
-        question: "¿Los ejercicios de Kegel realmente funcionan?",
+        question: "¿Se puede operar por laparoscopia?",
         answer:
-          "Sí, siempre que se realicen con la técnica correcta y de forma constante; muchas pacientes los hacen de manera incorrecta sin darse cuenta, por lo que la guía dirigida mejora notablemente el resultado.",
+          "En muchos casos sí; la vía quirúrgica (laparoscópica, abierta o vaginal) se define según el tamaño, número y ubicación de los miomas.",
       },
     ],
-    relatedServices: ["s-tratamiento-para-incontinencia-urinaria"],
-    relatedSymptoms: ["sy-necesidad-de-orinar-con-frecuencia"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/incontinencia-urinaria.jpg",
+    relatedServices: ["s-histerectomia", "s-ecografia", "s-biopsia-de-endometrio"],
+    relatedSymptoms: [
+      "sy-sangrado-uterino-anormal",
+      "sy-presion-pelvica",
+      "sy-calambres-menstruales",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/miomatosis-uterina.jpg",
     seo: {
-      title: "Incontinencia Urinaria en la Mujer | Urología Ginecológica",
+      title: "Miomatosis Uterina | Ginecóloga en CDMX",
       description:
-        "Los escapes de orina tienen tratamiento real. Diagnóstico y manejo de incontinencia urinaria con la Dra. Miroslava Castro en CDMX.",
+        "Diagnóstico y tratamiento médico o quirúrgico de miomas uterinos y sangrado abundante con la Dra. Miroslava Castro en CDMX.",
+      keywords: ["miomatosis uterina", "miomas tratamiento CDMX", "ginecóloga miomas"],
+    },
+  },
+  {
+    id: "d-adenomiosis-y-polipos-uterinos",
+    slug: "adenomiosis-y-polipos-uterinos",
+    name: "Adenomiosis y Pólipos Uterinos",
+    technicalName: "Adenomiosis Uterina y Pólipos Endometriales",
+    colloquialNames: ["pólipos en el útero", "útero engrosado"],
+    description:
+      "La adenomiosis y los pólipos uterinos son dos causas estructurales muy frecuentes de sangrado uterino anormal y cólicos intensos. En la adenomiosis, el tejido endometrial se infiltra dentro de la pared muscular del útero causando dolor y sangrado abundante; los pólipos uterinos son crecimientos focales del endometrio que suelen provocar manchado intermenstrual o periodos prolongados.",
+    symptoms: [
+      "Sangrado menstrual muy abundante o con coágulos",
+      "Manchado o sangrado entre periodos menstruales",
+      "Calambres menstruales intensos y progresivos (especialmente en adenomiosis)",
+      "Sensación de inflamación o pesadez en el bajo vientre",
+    ],
+    causes: [
+      "Infiltración de glándulas endometriales en el miometrio (adenomiosis)",
+      "Proliferación focal del tejido endometrial sensible a estrógenos (pólipos)",
+    ],
+    riskFactors: [
+      "Mujeres entre los 35 y 50 años",
+      "Cirugías uterinas previas",
+      "Desequilibrios hormonales con predominio estrogénico",
+    ],
+    complications: [
+      "Anemia secundaria al sangrado uterino anormal crónico",
+      "Dolor pélvico cíclico incapacitante",
+      "Necesidad de descartar hiperplasia endometrial mediante estudio histológico",
+    ],
+    treatments: [
+      "Diagnóstico preciso mediante ecografía ginecológica y biopsia de endometrio cuando se indica",
+      "Resección de pólipos uterinos o manejo médico hormonal de la adenomiosis",
+      "Histerectomía abierta o laparoscópica en adenomiosis severa refractaria a tratamiento",
+    ],
+    faqs: [
+      {
+        question: "¿Qué diferencia hay entre miomas, pólipos y adenomiosis?",
+        answer:
+          "Los miomas son nódulos de músculo uterino; los pólipos son crecimientos blandos del revestimiento interno (endometrio); y en la adenomiosis el endometrio invade difusamente el músculo del útero.",
+      },
+      {
+        question: "¿Los pólipos uterinos siempre deben estudiarse?",
+        answer:
+          "Sí, especialmente cuando causan sangrado uterino anormal o aparecen cerca o después de la menopausia, para confirmar su naturaleza benigna.",
+      },
+      {
+        question: "¿Cómo se detectan la adenomiosis y los pólipos?",
+        answer:
+          "La ecografía ginecológica transvaginal de alta resolución es el estudio de primera línea para identificar tanto pólipos endometriales como signos de adenomiosis.",
+      },
+    ],
+    relatedServices: ["s-ecografia", "s-biopsia-de-endometrio", "s-histerectomia"],
+    relatedSymptoms: [
+      "sy-sangrado-uterino-anormal",
+      "sy-calambres-menstruales",
+      "sy-presion-pelvica",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/adenomiosis-y-polipos-uterinos.jpg",
+    seo: {
+      title: "Adenomiosis y Pólipos Uterinos | Ginecóloga CDMX",
+      description:
+        "Diagnóstico y tratamiento de adenomiosis, pólipos uterinos y sangrado uterino anormal con la Dra. Miroslava Castro en CDMX.",
       keywords: [
-        "incontinencia urinaria mujer CDMX",
-        "escape de orina tratamiento",
-        "urología ginecológica",
+        "adenomiosis tratamiento CDMX",
+        "pólipos uterinos síntomas",
+        "sangrado uterino anormal ginecóloga",
       ],
     },
   },
@@ -284,535 +567,249 @@ export const diseases: MedicalCondition[] = [
     technicalName: "Endometriosis Pélvica",
     colloquialNames: [],
     description:
-      "La endometriosis es una condición en la que tejido similar al que recubre el interior del útero crece fuera de él, con mayor frecuencia en los ovarios, las trompas y el tejido pélvico. Este tejido responde a los cambios hormonales del ciclo menstrual igual que el endometrio, lo que provoca inflamación, dolor y, en algunos casos, dificultad para lograr un embarazo. Es una de las principales causas de dolor pélvico crónico en mujeres en edad reproductiva.",
+      "La endometriosis es una condición crónica en la que tejido similar al endometrio crece fuera del útero —como en los ovarios, ligamentos uterosacros o peritoneo pélvico—, provocando una reacción inflamatoria que causa cólicos menstruales severos, dolor pélvico crónico y dolor profundo durante las relaciones sexuales (dispareunia).",
     symptoms: [
-      "Dolor menstrual intenso que no mejora con analgésicos comunes",
-      "Dolor pélvico fuera del periodo menstrual",
-      "Dolor durante las relaciones sexuales",
-      "Periodos con flujo intenso",
-      "Dificultad para lograr un embarazo",
+      "Dolor menstrual intenso que no cede con analgésicos habituales",
+      "Dolor pélvico crónico fuera de los días de menstruación",
+      "Dolor profundo durante las relaciones sexuales (dispareunia)",
+      "Sangrado menstrual abundante o irregular",
     ],
     causes: [
-      "Causa exacta no completamente conocida",
-      "Menstruación retrógrada (flujo menstrual que regresa hacia la pelvis)",
-      "Factores genéticos e inmunológicos",
+      "Flujo menstrual retrógrado con implantación de células endometriales",
+      "Factores inflamatorios, inmunológicos y genéticos",
     ],
     riskFactors: [
       "Antecedente familiar de endometriosis",
-      "Menstruación a edad temprana",
-      "Ciclos menstruales cortos o periodos prolongados",
-      "Nunca haber tenido un embarazo",
+      "Inicio temprano de la menstruación",
+      "Ciclos menstruales cortos o flujo prolongado",
     ],
     complications: [
-      "Infertilidad o dificultad para concebir",
-      "Dolor pélvico crónico",
-      "Formación de quistes ováricos (endometriomas)",
+      "Dolor pélvico crónico e hipertonía secundaria del piso pélvico",
+      "Formación de quistes endometriósicos en los ovarios (endometriomas)",
+      "Adherencias pélvicas",
     ],
     treatments: [
-      "Manejo del dolor con antiinflamatorios bajo supervisión médica",
-      "Tratamiento hormonal para suprimir el crecimiento del tejido endometrial",
-      "Cirugía laparoscópica en casos que no responden a tratamiento médico",
-      "Seguimiento especializado si hay deseo de embarazo",
+      "Tratamiento médico hormonal para frenar la actividad de los focos endometriósicos",
+      "Manejo integral del dolor pélvico y de la contractura asociada del piso pélvico",
+      "Abordaje quirúrgico laparoscópico en casos seleccionados",
     ],
     faqs: [
       {
-        question: "¿La endometriosis se cura?",
+        question: "¿Por qué la endometriosis causa dolor en las relaciones sexuales?",
         answer:
-          "No existe una cura definitiva, pero sí tratamientos efectivos —médicos y quirúrgicos— para controlar el dolor y la progresión de la enfermedad según cada caso.",
+          "Porque los implantes inflamatorios suelen ubicarse detrás del útero y en los ligamentos pélvicos profundos, además de generar contractura refleja del piso pélvico.",
       },
       {
-        question: "¿La endometriosis siempre causa infertilidad?",
+        question: "¿La endometriosis se puede controlar sin cirugía?",
         answer:
-          "No en todos los casos. Muchas mujeres con endometriosis logran embarazarse; sin embargo, sí es una causa reconocida de dificultad para concebir que amerita valoración especializada.",
+          "En muchas pacientes el tratamiento hormonal continuo controla eficazmente el dolor y evita la progresión de las lesiones; la cirugía se indica cuando no hay respuesta o existen quistes complejos.",
       },
       {
-        question: "¿Cómo se diagnostica la endometriosis?",
+        question: "¿Es normal que el cólico menstrual sea incapacitante?",
         answer:
-          "El ultrasonido pélvico/transvaginal es la primera herramienta diagnóstica; en algunos casos se requiere laparoscopia para confirmar el diagnóstico y, al mismo tiempo, tratar las lesiones.",
+          "Nunca es normal que el dolor menstrual impida trabajar o realizar tus actividades; ese es el síntoma cardinal para descartar endometriosis.",
       },
     ],
-    relatedServices: ["s-ecografia"],
-    relatedSymptoms: ["sy-calambres-menstruales", "sy-periodos-con-flujo-intenso", "sy-presion-pelvica"],
-    lastReviewed: "2026-11-23",
+    relatedServices: ["s-ecografia", "s-check-up-ginecologico"],
+    relatedSymptoms: ["sy-calambres-menstruales", "sy-dispareunia", "sy-presion-pelvica"],
+    lastReviewed: "2026-11-30",
     image: "/images/diseases/endometriosis.jpg",
     seo: {
       title: "Endometriosis | Diagnóstico y Tratamiento en CDMX",
       description:
-        "Dolor menstrual intenso y dolor pélvico crónico pueden ser endometriosis. Diagnóstico y tratamiento con la Dra. Miroslava Castro en CDMX.",
+        "Manejo especializado de endometriosis, dolor menstrual severo y dispareunia con la Dra. Miroslava Castro en Ciudad de México.",
       keywords: ["endometriosis síntomas", "dolor pélvico crónico CDMX", "ginecóloga endometriosis"],
-    },
-  },
-  {
-    id: "d-prolapso-de-organos-pelvicos",
-    slug: "prolapso-de-organos-pelvicos",
-    name: "Prolapso de Órganos Pélvicos",
-    technicalName: "Prolapso de Órganos Pélvicos (POP)",
-    colloquialNames: ["caída de la matriz", "matriz caída"],
-    description:
-      "El prolapso de órganos pélvicos ocurre cuando los músculos y ligamentos que sostienen la vejiga, el útero o el recto se debilitan, permitiendo que estos órganos desciendan hacia la vagina o incluso sobresalgan de ella. Es más frecuente después de partos vaginales y en la menopausia, por la pérdida de soporte y elasticidad de los tejidos pélvicos, y afecta de forma directa la calidad de vida, la actividad física y la vida sexual.",
-    symptoms: [
-      "Sensación de presión o peso en la pelvis",
-      "Sensación de un bulto o abultamiento vaginal",
-      "Molestia que empeora al estar de pie mucho tiempo",
-      "Dificultad para vaciar completamente la vejiga o el recto",
-    ],
-    causes: [
-      "Debilidad del piso pélvico tras partos vaginales",
-      "Disminución de estrógeno en la menopausia",
-      "Esfuerzo físico crónico (tos crónica, estreñimiento, cargar peso)",
-      "Cirugías pélvicas previas, como la histerectomía",
-    ],
-    riskFactors: [
-      "Múltiples partos vaginales",
-      "Partos de productos de alto peso",
-      "Obesidad",
-      "Edad avanzada",
-      "Estreñimiento crónico",
-    ],
-    complications: [
-      "Dificultad para vaciar vejiga o intestino",
-      "Infecciones urinarias de repetición",
-      "Impacto significativo en la vida sexual y la actividad diaria",
-    ],
-    treatments: [
-      "Rehabilitación del piso pélvico",
-      "Uso de pesario vaginal como manejo conservador",
-      "Corrección quirúrgica cuando el prolapso es sintomático o avanzado",
-    ],
-    faqs: [
-      {
-        question: "¿El prolapso de órganos pélvicos solo le pasa a mujeres mayores?",
-        answer:
-          "Es más frecuente con la edad y después de la menopausia, pero también puede presentarse en mujeres jóvenes con partos vaginales múltiples o esfuerzo físico crónico.",
-      },
-      {
-        question: "¿Siempre se necesita cirugía para el prolapso?",
-        answer:
-          "No. Los prolapsos leves a moderados suelen manejarse con rehabilitación de piso pélvico o un pesario; la cirugía se reserva para casos sintomáticos que no mejoran con manejo conservador.",
-      },
-      {
-        question: "¿El prolapso afecta la vida sexual?",
-        answer:
-          "Puede generar molestia o incomodidad durante las relaciones sexuales según su grado; es un aspecto que se aborda de forma abierta al definir el plan de tratamiento más adecuado.",
-      },
-    ],
-    relatedServices: ["s-tratamiento-para-prolapso-de-organos-pelvicos"],
-    relatedSymptoms: ["sy-presion-pelvica"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/prolapso-de-organos-pelvicos.jpg",
-    seo: {
-      title: "Prolapso de Órganos Pélvicos | Urología Ginecológica CDMX",
-      description:
-        "La sensación de presión o bulto vaginal puede ser prolapso de órganos pélvicos. Diagnóstico y tratamiento con la Dra. Miroslava Castro.",
-      keywords: [
-        "prolapso de órganos pélvicos",
-        "matriz caída tratamiento",
-        "urología ginecológica CDMX",
-      ],
-    },
-  },
-  {
-    id: "d-vejiga-hiperactiva",
-    slug: "vejiga-hiperactiva",
-    name: "Vejiga Hiperactiva",
-    technicalName: "Síndrome de Vejiga Hiperactiva",
-    colloquialNames: [],
-    description:
-      "La vejiga hiperactiva es un conjunto de síntomas caracterizado por una necesidad repentina e intensa de orinar, difícil de posponer, que suele acompañarse de orinar con mucha frecuencia durante el día y despertar varias veces por la noche para hacerlo. No siempre se acompaña de escapes de orina, pero cuando los hay, se habla de incontinencia de urgencia. Afecta de forma importante la vida cotidiana, el sueño y la tranquilidad de quien la padece.",
-    symptoms: [
-      "Urgencia repentina e intensa para orinar",
-      "Aumento en la frecuencia de las micciones durante el día",
-      "Necesidad de levantarse varias veces por la noche a orinar",
-      "Escape de orina asociado a la urgencia, en algunos casos",
-    ],
-    causes: [
-      "Contracciones involuntarias del músculo de la vejiga",
-      "Cambios hormonales en la menopausia",
-      "Irritación vesical por infecciones urinarias de repetición",
-      "Factores neurológicos en algunos casos",
-    ],
-    riskFactors: [
-      "Edad avanzada",
-      "Menopausia",
-      "Obesidad",
-      "Consumo elevado de cafeína o bebidas irritantes para la vejiga",
-    ],
-    complications: [
-      "Alteración del sueño por los despertares nocturnos",
-      "Aislamiento social por temor a no encontrar un baño a tiempo",
-      "Infecciones urinarias asociadas",
-    ],
-    treatments: [
-      "Entrenamiento vesical y modificación de hábitos de líquidos",
-      "Ejercicios de piso pélvico",
-      "Tratamiento médico específico para reducir la urgencia",
-      "Opciones especializadas cuando el tratamiento inicial no es suficiente",
-    ],
-    faqs: [
-      {
-        question: "¿Vejiga hiperactiva es lo mismo que una infección urinaria?",
-        answer:
-          "No. Aunque ambas pueden causar urgencia y frecuencia urinaria, la vejiga hiperactiva no es una infección —es un trastorno funcional de la vejiga— y su tratamiento es distinto.",
-      },
-      {
-        question: "¿Tomar menos agua ayuda a controlar la vejiga hiperactiva?",
-        answer:
-          "No es la solución: restringir líquidos de forma importante puede concentrar la orina e irritar más la vejiga. El manejo adecuado es a través de entrenamiento vesical guiado, no de deshidratarse.",
-      },
-      {
-        question: "¿La vejiga hiperactiva tiene cura?",
-        answer:
-          "No siempre se habla de 'cura' definitiva, pero la mayoría de las pacientes logra un control muy bueno de los síntomas con entrenamiento vesical y tratamiento dirigido.",
-      },
-    ],
-    relatedServices: ["s-tratamiento-para-incontinencia-urinaria"],
-    relatedSymptoms: ["sy-necesidad-de-orinar-con-frecuencia"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/vejiga-hiperactiva.jpg",
-    seo: {
-      title: "Vejiga Hiperactiva | Urología Ginecológica CDMX",
-      description:
-        "Urgencia e idas frecuentes al baño pueden ser vejiga hiperactiva. Diagnóstico y tratamiento con la Dra. Miroslava Castro en CDMX.",
-      keywords: [
-        "vejiga hiperactiva tratamiento",
-        "urgencia urinaria mujer",
-        "urología ginecológica CDMX",
-      ],
-    },
-  },
-  {
-    id: "d-miomatosis-uterina",
-    slug: "miomatosis-uterina",
-    name: "Miomatosis Uterina",
-    technicalName: "Leiomiomas Uterinos",
-    colloquialNames: ["miomas", "fibromas uterinos"],
-    description:
-      "La miomatosis uterina es la presencia de miomas, tumores benignos que crecen en la pared del útero y que son extremadamente comunes en mujeres en edad reproductiva. Su tamaño y número son muy variables: algunos son tan pequeños que no causan ninguna molestia, mientras que otros provocan sangrado menstrual abundante, dolor pélvico o presión sobre órganos vecinos. Su naturaleza benigna no significa que deban ignorarse cuando generan síntomas.",
-    symptoms: [
-      "Periodos menstruales con flujo intenso o prolongado",
-      "Sangrado entre periodos menstruales",
-      "Sensación de presión o pesadez pélvica",
-      "Dolor pélvico",
-      "Fatiga relacionada con la pérdida de sangre",
-    ],
-    causes: [
-      "Crecimiento dependiente de estrógeno y progesterona del tejido muscular uterino",
-      "Factores genéticos",
-    ],
-    riskFactors: [
-      "Edad reproductiva, con mayor frecuencia entre los 30 y 50 años",
-      "Antecedente familiar de miomatosis",
-      "Obesidad",
-      "Nunca haber tenido un embarazo",
-    ],
-    complications: [
-      "Anemia por sangrado menstrual abundante",
-      "Presión sobre la vejiga o el recto según su localización",
-      "Dificultad para el embarazo en casos seleccionados",
-    ],
-    treatments: [
-      "Vigilancia periódica cuando el mioma es pequeño y asintomático",
-      "Tratamiento médico para controlar el sangrado",
-      "Miomectomía para retirar el mioma conservando el útero",
-      "Histerectomía en casos sintomáticos sin deseo de fertilidad futura",
-    ],
-    faqs: [
-      {
-        question: "¿Los miomas uterinos se vuelven cáncer?",
-        answer:
-          "Los miomas son tumores benignos y su transformación maligna es muy poco frecuente; sin embargo, todo mioma debe vigilarse y evaluarse con estudios de imagen para confirmar su naturaleza.",
-      },
-      {
-        question: "¿Todos los miomas requieren cirugía?",
-        answer:
-          "No. Muchos miomas pequeños y sin síntomas solo requieren vigilancia periódica; la cirugía se reserva para miomas que causan sangrado abundante, dolor o crecimiento significativo.",
-      },
-      {
-        question: "¿Los miomas pueden provocar anemia?",
-        answer:
-          "Sí, cuando causan sangrado menstrual abundante y prolongado de forma sostenida, la pérdida de sangre puede llevar a una anemia que también debe tratarse.",
-      },
-    ],
-    relatedServices: ["s-histerectomia", "s-ecografia"],
-    relatedSymptoms: [
-      "sy-periodos-con-flujo-intenso",
-      "sy-presion-pelvica",
-      "sy-sangrado-entre-periodos",
-      "sy-fatiga",
-    ],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/miomatosis-uterina.jpg",
-    seo: {
-      title: "Miomatosis Uterina | Ginecóloga en CDMX",
-      description:
-        "Sangrado abundante y dolor pélvico pueden ser miomas uterinos. Diagnóstico y opciones de tratamiento con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["miomatosis uterina", "miomas tratamiento CDMX", "ginecóloga miomas"],
     },
   },
   {
     id: "d-quistes-ovaricos",
     slug: "quistes-ovaricos",
-    name: "Quistes Ováricos",
-    technicalName: "Quistes de Ovario",
-    colloquialNames: ["quistes en el ovario"],
+    name: "Quistes de Ovario",
+    technicalName: "Quistes Ováricos Funcionales y Complejos",
+    colloquialNames: ["quistes en los ovarios"],
     description:
-      "Los quistes ováricos son bolsas llenas de líquido que se forman dentro o sobre la superficie de un ovario. La mayoría son funcionales, se forman durante el ciclo menstrual normal y desaparecen solos en pocas semanas sin causar ningún problema. Otros, sin embargo, pueden crecer, causar dolor o requerir estudio y tratamiento específico, por lo que su hallazgo siempre amerita seguimiento ginecológico.",
+      "Los quistes de ovario son sacos llenos de líquido que se forman en el interior o la superficie ovárica. Muchos son funcionales y se resuelven espontáneamente, pero otros —como los cistoadenomas, teratomas o endometriomas— persisten o crecen, causando dolor pélvico lateralizado, presión o irregularidades en el ciclo.",
     symptoms: [
-      "Sensación de presión o peso pélvico de un solo lado",
-      "Dolor pélvico que puede ser intermitente o constante",
-      "Distensión abdominal",
-      "Dolor durante las relaciones sexuales en algunos casos",
+      "Dolor o punzada pélvica predominante de un lado",
+      "Sensación de presión o distensión en el abdomen bajo",
+      "Dolor durante las relaciones sexuales o el ejercicio",
+      "Alteraciones o retrasos en el ciclo menstrual en algunos tipos de quiste",
     ],
     causes: [
-      "Formación normal durante el ciclo menstrual (quistes funcionales)",
-      "Endometriosis (quistes endometriósicos)",
-      "Síndrome de ovario poliquístico",
+      "Falta de ruptura del folículo durante el ciclo ovulatorio (quistes funcionales)",
+      "Endometriosis ovárica (endometriomas)",
+      "Crecimientos benignos de células ováricas (cistoadenomas o dermoides)",
     ],
     riskFactors: [
       "Edad reproductiva",
-      "Antecedente de endometriosis",
-      "Síndrome de ovario poliquístico",
-      "Tratamientos de fertilidad",
+      "Antecedente de endometriosis o desequilibrios hormonales",
+      "Quistes ováricos previos",
     ],
     complications: [
-      "Torsión ovárica si el quiste es grande, una urgencia que requiere atención inmediata",
-      "Ruptura del quiste con dolor agudo",
-      "Crecimiento progresivo en quistes no funcionales",
+      "Torsión de ovario con dolor agudo (urgencia ginecológica)",
+      "Ruptura del quiste con dolor pélvico súbito",
+      "Compresión pélvica por crecimiento progresivo",
     ],
     treatments: [
-      "Vigilancia con ultrasonido en quistes funcionales pequeños",
-      "Tratamiento médico para regular el ciclo y prevenir nuevos quistes funcionales",
-      "Cirugía laparoscópica en quistes grandes, persistentes o con características sospechosas",
+      "Seguimiento por ecografía ginecológica en quistes simples pequeños",
+      "Manejo hormonal para regular la ovulación y prevenir nuevos quistes funcionales",
+      "Resección quirúrgica conservando el tejido ovárico sano cuando el quiste persiste o es complejo",
     ],
     faqs: [
       {
-        question: "¿Todo quiste ovárico necesita cirugía?",
+        question: "¿Todos los quistes de ovario se operan?",
         answer:
-          "No. La mayoría de los quistes funcionales desaparecen solos en uno o dos ciclos menstruales; la cirugía se considera cuando el quiste es grande, persiste en el tiempo o tiene características que ameritan descartar otras causas.",
+          "No. La mayoría de los quistes simples pequeños desaparece por sí sola en pocas semanas; el ultrasonido de seguimiento define cuáles requieren tratamiento quirúrgico.",
       },
       {
-        question: "¿Un quiste ovárico puede doler de repente de forma intensa?",
+        question: "¿Qué señal de alarma puede dar un quiste de ovario?",
         answer:
-          "Sí, y es una señal de alarma: un dolor pélvico súbito e intenso puede indicar torsión o ruptura del quiste, situaciones que requieren valoración médica inmediata.",
+          "Un dolor abdominal o pélvico repentino y muy intenso, a veces con náusea o mareo, puede indicar torsión o ruptura del quiste y requiere acudir a urgencias.",
       },
       {
-        question: "¿Un quiste ovárico afecta la fertilidad?",
+        question: "¿Cómo se diferencia un quiste benigno de uno que requiere más estudio?",
         answer:
-          "La mayoría de los quistes funcionales no afecta la fertilidad; en quistes relacionados con endometriosis o que requieren cirugía, se evalúa el impacto de forma individual.",
+          "Mediante las características observadas en la ecografía ginecológica (tamaño, paredes, contenido líquido o sólido) y, cuando se indica, marcadores complementarios.",
       },
     ],
-    relatedServices: ["s-ecografia"],
-    relatedSymptoms: ["sy-presion-pelvica"],
-    lastReviewed: "2026-11-23",
+    relatedServices: ["s-ecografia", "s-check-up-ginecologico"],
+    relatedSymptoms: ["sy-presion-pelvica", "sy-calambres-menstruales"],
+    lastReviewed: "2026-11-30",
     image: "/images/diseases/quistes-ovaricos.jpg",
     seo: {
-      title: "Quistes Ováricos | Diagnóstico en CDMX",
+      title: "Quistes de Ovario | Diagnóstico y Tratamiento CDMX",
       description:
-        "Dolor pélvico de un solo lado puede deberse a un quiste ovárico. Diagnóstico con ultrasonido y seguimiento con la Dra. Miroslava Castro.",
-      keywords: ["quiste ovárico síntomas", "quiste en el ovario CDMX", "ginecóloga quistes"],
+        "Valoración por ecografía y tratamiento de quistes de ovario con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: ["quistes de ovario CDMX", "quistes ováricos tratamiento", "ginecóloga quistes"],
     },
   },
   {
-    id: "d-sindrome-de-ovario-poliquistico",
-    slug: "sindrome-de-ovario-poliquistico",
-    name: "Síndrome de Ovario Poliquístico",
-    technicalName: "Síndrome de Ovario Poliquístico (SOP)",
-    colloquialNames: ["ovarios poliquísticos", "SOP"],
+    id: "d-vph-cervical-y-verrugas-vulvares",
+    slug: "vph-cervical-y-verrugas-vulvares",
+    name: "VPH Cervical y Verrugas Vulvares",
+    technicalName: "Infección por Virus del Papiloma Humano y Condilomatosis Vulvar",
+    colloquialNames: ["virus del papiloma humano", "VPH", "condilomas", "verrugas genitales"],
     description:
-      "El síndrome de ovario poliquístico es un trastorno hormonal frecuente en mujeres en edad reproductiva, caracterizado por ciclos menstruales irregulares, niveles elevados de andrógenos y, con frecuencia, múltiples folículos pequeños en los ovarios visibles por ultrasonido. Más allá de la irregularidad menstrual, puede afectar la fertilidad y asociarse a resistencia a la insulina, por lo que su manejo suele ser integral.",
+      "La infección por el Virus del Papiloma Humano (VPH) puede manifestarse de dos formas principales en la consulta ginecológica: como lesiones microscópicas en el cuello del útero detectadas en el check-up (Papanicolau y colposcopia) o como verrugas vulvares visibles (condilomas). Su diagnóstico oportuno permite tratar las lesiones y prevenir la progresión a lesiones premalignas cervicales.",
     symptoms: [
-      "Ciclos menstruales irregulares o ausentes",
-      "Exceso de vello corporal o facial",
-      "Acné persistente",
-      "Dificultad para lograr un embarazo",
-      "Aumento de peso difícil de controlar",
+      "Las lesiones por VPH cervical suelen ser asintomáticas y solo se detectan en el check-up",
+      "Aparición de pequeñas prominencias o verrugas en la vulva o región perianal",
+      "Comezón, roce o ardor local cuando existen verrugas vulvares",
+      "Sangrado leve tras las relaciones sexuales en lesiones cervicales",
     ],
     causes: [
-      "Alteración hormonal con exceso de andrógenos",
-      "Resistencia a la insulina",
-      "Factores genéticos",
+      "Transmisión por contacto íntimo piel con piel o mucosas con genotipos de VPH de bajo o alto riesgo",
     ],
     riskFactors: [
-      "Antecedente familiar de SOP",
-      "Obesidad",
-      "Resistencia a la insulina o antecedente de diabetes en la familia",
+      "Inicio de vida sexual sin esquema completo de vacunación contra VPH",
+      "Falta de tamizaje periódico con Papanicolau o colposcopia",
+      "Tabaquismo o estados de inmunosupresión que dificultan eliminar el virus",
     ],
     complications: [
-      "Infertilidad por falta de ovulación regular",
-      "Diabetes tipo 2 a largo plazo",
-      "Engrosamiento endometrial por ciclos anovulatorios prolongados",
+      "Progresión de lesiones cervicales de alto grado no vigiladas",
+      "Crecimiento o multiplicación de las verrugas vulvares",
+      "Ansiedad o impacto en la vida íntima por falta de información clara",
     ],
     treatments: [
-      "Cambios en estilo de vida y control de peso",
-      "Tratamiento hormonal para regular los ciclos menstruales",
-      "Tratamiento específico para favorecer la ovulación si hay deseo de embarazo",
-      "Manejo de la resistencia a la insulina cuando está presente",
+      "Evaluación dirigida con colposcopia y biopsia de cérvix cuando hay hallazgos cervicales",
+      "Tratamiento ablativo o escisional de lesiones cervicales según su grado",
+      "Eliminación médica o instrumental de verrugas vulvares y orientación preventiva",
     ],
     faqs: [
       {
-        question: "¿El síndrome de ovario poliquístico impide tener hijos?",
+        question: "¿Tener VPH significa que tengo cáncer?",
         answer:
-          "No impide el embarazo de forma definitiva, pero sí puede dificultar la ovulación regular; con tratamiento específico, muchas mujeres con SOP logran embarazarse.",
+          "No. La mayoría de las infecciones por VPH son transitorias o producen lesiones benignas o tratables; precisamente el control con colposcopia evita que evolucionen.",
       },
       {
-        question: "¿Se necesita tener muchos quistes en el ovario para tener SOP?",
+        question: "¿Los tipos de VPH que causan verrugas vulvares son los mismos que causan lesiones en el cérvix?",
         answer:
-          "No es indispensable. El diagnóstico se basa en una combinación de criterios clínicos, hormonales y de ultrasonido, no únicamente en la cantidad de folículos observados.",
+          "Habitualmente las verrugas vulvares son causadas por genotipos de bajo riesgo, pero siempre se recomienda revisar también el cuello uterino mediante Papanicolau y colposcopia.",
       },
       {
-        question: "¿El SOP se relaciona con el aumento de peso?",
+        question: "¿Puedo vacunarme contra el VPH si ya tuve una lesión o verrugas?",
         answer:
-          "Existe una relación frecuente con la resistencia a la insulina y el aumento de peso, por lo que el manejo del SOP suele incluir también cambios en el estilo de vida.",
+          "Sí. La vacuna sigue ofreciendo protección frente a otros genotipos del virus a los que aún no has estado expuesta.",
       },
     ],
-    relatedServices: ["s-ecografia"],
-    relatedSymptoms: ["sy-ciclos-irregulares", "sy-falta-de-menstruacion"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/sindrome-de-ovario-poliquistico.jpg",
+    relatedServices: ["s-colposcopia", "s-biopsia-de-cervix", "s-check-up-ginecologico"],
+    relatedSymptoms: ["sy-irritacion-vaginal", "sy-sangrado-uterino-anormal"],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/vph-cervical-y-verrugas-vulvares.jpg",
     seo: {
-      title: "Síndrome de Ovario Poliquístico (SOP) | CDMX",
+      title: "VPH Cervical y Verrugas Vulvares | Ginecóloga CDMX",
       description:
-        "Ciclos irregulares y dificultad para embarazarte pueden ser SOP. Diagnóstico y tratamiento integral con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["ovario poliquístico síntomas", "SOP tratamiento CDMX", "ginecóloga SOP"],
-    },
-  },
-  {
-    id: "d-cistitis-intersticial",
-    slug: "cistitis-intersticial",
-    name: "Cistitis Intersticial",
-    technicalName: "Síndrome de Vejiga Dolorosa",
-    colloquialNames: ["vejiga dolorosa"],
-    description:
-      "La cistitis intersticial, también llamada síndrome de vejiga dolorosa, es una condición crónica que provoca dolor o presión en la vejiga y la pelvis, junto con necesidad urgente y frecuente de orinar, sin que exista una infección urinaria activa que lo explique. Al no deberse a una infección, no responde a los antibióticos, lo que frecuentemente retrasa su diagnóstico correcto.",
-    symptoms: [
-      "Dolor o presión pélvica que empeora al llenarse la vejiga",
-      "Necesidad urgente y frecuente de orinar",
-      "Dolor al orinar sin evidencia de infección",
-      "Dolor durante las relaciones sexuales en algunos casos",
-    ],
-    causes: [
-      "Causa exacta no completamente conocida",
-      "Alteración del revestimiento protector de la vejiga",
-      "Posible componente inflamatorio o autoinmune",
-    ],
-    riskFactors: [
-      "Sexo femenino",
-      "Edad entre 30 y 50 años",
-      "Antecedente de otras condiciones de dolor crónico",
-    ],
-    complications: [
-      "Dolor crónico que afecta la calidad de vida",
-      "Alteración del sueño por la frecuencia urinaria nocturna",
-      "Impacto emocional por el diagnóstico tardío frecuente",
-    ],
-    treatments: [
-      "Modificación de la dieta para identificar alimentos irritantes de la vejiga",
-      "Entrenamiento vesical y fisioterapia de piso pélvico",
-      "Tratamiento médico específico para el dolor vesical",
-      "Instilaciones vesicales en casos seleccionados",
-    ],
-    faqs: [
-      {
-        question: "¿La cistitis intersticial es una infección urinaria?",
-        answer:
-          "No. A diferencia de una infección urinaria, en la cistitis intersticial los cultivos de orina son negativos; por eso los antibióticos no la resuelven y se requiere un abordaje distinto.",
-      },
-      {
-        question: "¿Por qué tarda tanto en diagnosticarse?",
-        answer:
-          "Porque sus síntomas se parecen a los de una infección urinaria recurrente, lo que lleva a tratamientos repetidos con antibióticos antes de considerar este diagnóstico específico.",
-      },
-      {
-        question: "¿Existen alimentos que empeoran la cistitis intersticial?",
-        answer:
-          "Algunas pacientes identifican que ciertos alimentos o bebidas (como cafeína, alcohol o comidas muy condimentadas) agravan sus síntomas; llevar un registro ayuda a identificar los propios desencadenantes.",
-      },
-    ],
-    relatedServices: [],
-    relatedSymptoms: [
-      "sy-dolor-al-orinar",
-      "sy-presion-pelvica",
-      "sy-necesidad-de-orinar-con-frecuencia",
-    ],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/cistitis-intersticial.jpg",
-    seo: {
-      title: "Cistitis Intersticial | Urología Ginecológica CDMX",
-      description:
-        "Dolor vesical sin infección puede ser cistitis intersticial. Diagnóstico y tratamiento especializado con la Dra. Miroslava Castro en CDMX.",
+        "Diagnóstico por colposcopia y tratamiento de VPH cervical y verrugas vulvares con la Dra. Miroslava Castro en Ciudad de México.",
       keywords: [
-        "cistitis intersticial síntomas",
-        "vejiga dolorosa tratamiento",
-        "urología ginecológica CDMX",
+        "VPH cervical tratamiento CDMX",
+        "verrugas vulvares ginecóloga",
+        "colposcopia VPH CDMX",
       ],
     },
   },
   {
-    id: "d-infecciones-urinarias-recurrentes",
-    slug: "infecciones-urinarias-recurrentes",
-    name: "Infecciones Urinarias Recurrentes",
-    technicalName: "Infección de Vías Urinarias Recurrente",
-    colloquialNames: ["infecciones de orina repetidas"],
+    id: "d-bartolinitis-e-infecciones-vaginales",
+    slug: "bartolinitis-e-infecciones-vaginales",
+    name: "Bartolinitis e Infecciones Vulvovaginales",
+    technicalName: "Bartolinitis, Quiste de Bartolino y Vulvovaginitis",
+    colloquialNames: ["quiste de Bartolino", "inflamación de glándula de Bartolino", "infección vaginal"],
     description:
-      "Las infecciones urinarias recurrentes se definen como episodios repetidos de infección de vías urinarias —generalmente tres o más en un año—, un problema especialmente frecuente en mujeres por la anatomía de la uretra. Más allá de tratar cada episodio, el abordaje de urología ginecológica busca identificar la causa de fondo de la recurrencia para romper el ciclo de infecciones repetidas.",
+      "La bartolinitis es la obstrucción e inflamación —a menudo infecciosa— de una de las glándulas de Bartolino situadas a cada lado de la entrada vaginal, formando un bulto doloroso que dificulta caminar o sentarse. Junto con las infecciones vulvovaginales recurrentes, requiere una valoración ginecológica precisa para aliviar la inflamación, drenar o marsupializar la glándula cuando es necesario y erradicar el agente causal.",
     symptoms: [
-      "Ardor o dolor al orinar",
-      "Necesidad urgente y frecuente de orinar",
-      "Orina de olor fuerte o aspecto turbio",
-      "Molestia pélvica baja durante el episodio activo",
+      "Bulto o inflamación dolorosa en uno de los labios cerca de la entrada vaginal (bartolinitis)",
+      "Dolor vulvar que aumenta al sentarse, caminar o tener relaciones sexuales",
+      "Ardor, comezón o enrojecimiento vulvovaginal",
+      "Cambios en la cantidad, color u olor del flujo vaginal",
     ],
     causes: [
-      "Anatomía uretral femenina, más corta y cercana al recto",
-      "Relaciones sexuales frecuentes",
-      "Vaciamiento vesical incompleto",
-      "Disminución de estrógeno en la menopausia, que favorece la recurrencia",
+      "Obstrucción del conducto de la glándula de Bartolino con sobreinfección bacteriana",
+      "Desequilibrio de la microbiota vaginal por hongos (candidiasis) o bacterias (vaginosis)",
     ],
     riskFactors: [
-      "Actividad sexual frecuente",
-      "Menopausia",
-      "Diabetes",
-      "Anomalías anatómicas de las vías urinarias",
+      "Antecedente previo de quiste de Bartolino",
+      "Infecciones vulvovaginales no tratadas o automedicadas",
+      "Uso de duchas vaginales o productos irritantes",
+      "Diabetes no controlada",
     ],
     complications: [
-      "Infección que asciende hacia el riñón si no se trata a tiempo",
-      "Impacto en la calidad de vida por la frecuencia de los episodios",
-      "Resistencia a antibióticos por tratamientos repetidos sin estudio de fondo",
+      "Formación de un absceso de Bartolino muy doloroso",
+      "Recurrencia del quiste si no se realiza el drenaje o manejo quirúrgico adecuado",
+      "Vulvovaginitis crónica por tratamientos empíricos repetidos",
     ],
     treatments: [
-      "Identificación y tratamiento de la causa de fondo de la recurrencia",
-      "Medidas preventivas de higiene y hábitos urinarios",
-      "Tratamiento con estrógeno local en mujeres posmenopáusicas, cuando está indicado",
-      "Profilaxis antibiótica en casos seleccionados",
+      "Manejo médico antiinflamatorio y antimicrobiano específico",
+      "Drenaje o cirugía menor (marsupialización) en quistes o abscesos de Bartolino",
+      "Restauración del equilibrio de la flora vaginal y medidas de cuidado vulvar",
     ],
     faqs: [
       {
-        question: "¿Cuántas infecciones urinarias al año se consideran 'recurrentes'?",
+        question: "¿Qué diferencia hay entre un quiste de Bartolino y una bartolinitis aguda?",
         answer:
-          "Generalmente se consideran recurrentes tres o más episodios confirmados en un año, o dos o más en seis meses; a partir de ahí se recomienda un estudio más completo para identificar la causa.",
+          "El quiste es la acumulación de líquido por obstrucción del conducto y a veces duele poco; cuando se infecta se vuelve una bartolinitis o absceso, con dolor intenso, calor y aumento rápido de volumen.",
       },
       {
-        question: "¿Por qué las infecciones urinarias son más frecuentes después de la menopausia?",
+        question: "¿Se debe exprimir un quiste o absceso de Bartolino en casa?",
         answer:
-          "La disminución de estrógeno adelgaza el tejido de la uretra y la vejiga, lo que facilita que las bacterias se adhieran con más facilidad; por eso el tratamiento con estrógeno local es útil en muchos casos.",
+          "Nunca. Manipularlo en casa puede extender la infección a los tejidos profundos de la vulva; debe ser valorado y, si lo amerita, drenado en condiciones estériles.",
       },
       {
-        question: "¿Tomar antibiótico cada vez que hay síntomas es la solución a largo plazo?",
+        question: "¿Por qué regresan las infecciones vaginales cuando me automedico?",
         answer:
-          "No es ideal como única estrategia: tratar episodio por episodio sin buscar la causa de fondo favorece la resistencia a antibióticos; por eso el estudio de la recurrencia es importante.",
+          "Porque los óvulos o cremas de venta libre suelen cubrir solo un tipo de microorganismo y, si el causante es otro, la molestia persiste o regresa a los pocos días.",
       },
     ],
-    relatedServices: [],
-    relatedSymptoms: ["sy-dolor-al-orinar", "sy-necesidad-de-orinar-con-frecuencia"],
-    lastReviewed: "2026-11-23",
-    image: "/images/diseases/infecciones-urinarias-recurrentes.jpg",
+    relatedServices: ["s-cirugia-vaginal", "s-check-up-ginecologico"],
+    relatedSymptoms: ["sy-irritacion-vaginal", "sy-dispareunia", "sy-dolor-al-orinar"],
+    lastReviewed: "2026-11-30",
+    image: "/images/diseases/infecciones-vaginales.jpg",
     seo: {
-      title: "Infecciones Urinarias Recurrentes | CDMX",
+      title: "Bartolinitis e Infecciones Vaginales | Ginecóloga CDMX",
       description:
-        "¿Infecciones urinarias repetidas? Identificar la causa de fondo es clave. Diagnóstico y tratamiento con la Dra. Miroslava Castro en CDMX.",
+        "Tratamiento médico y quirúrgico de bartolinitis (quiste de Bartolino) e infecciones vulvovaginales con la Dra. Miroslava Castro en CDMX.",
       keywords: [
-        "infecciones urinarias recurrentes mujer",
-        "infección de orina repetida CDMX",
-        "urología ginecológica",
+        "bartolinitis tratamiento CDMX",
+        "quiste de Bartolino ginecóloga",
+        "infecciones vaginales CDMX",
       ],
     },
   },

@@ -23,36 +23,39 @@ export default function ContactoPage() {
 
   return (
     <main>
-      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Contacto" }]} isDark={false} />
+      <div className="bg-plum text-plum-foreground">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-2">
+          <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Contacto" }]} isDark />
+          <header className="mt-2 px-4">
+            <h1 className="font-heading text-3xl font-bold text-plum-foreground">Contacto</h1>
+          </header>
+        </div>
+      </div>
 
-      <header className="px-4 pt-2 pb-6">
-        <h1 className="font-heading mx-auto max-w-6xl text-3xl font-bold text-foreground">Contacto</h1>
-      </header>
-
-      <div className="mx-auto max-w-6xl px-4 pb-20">
+      <div className="mx-auto max-w-6xl px-4 py-10 pb-20">
         <MapFacade address={doctor.address} />
 
         <div className="mt-6 grid gap-5 sm:grid-cols-3">
-          <div className="petal-card border border-primary/20 bg-surface p-6">
+          <div className="petal-card border border-primary/30 bg-plum p-6 text-plum-foreground">
             <a
               href={whatsappLink}
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground"
+              className="flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-95"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               Agendar por WhatsApp
             </a>
             <a
               href={`tel:${doctor.phone}`}
-              className="mt-3 flex items-center justify-center gap-2 rounded-full border border-primary/30 px-5 py-3 text-sm font-semibold text-primary"
+              className="mt-3 flex items-center justify-center gap-2 rounded-full border border-plum-foreground/30 px-5 py-3 text-sm font-semibold text-plum-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               Llamar al consultorio
             </a>
           </div>
 
-          <div className="petal-card border border-border bg-background p-6">
+          <div className="petal-card border border-primary/20 bg-surface p-6">
             <div className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
               <p className="text-sm text-muted-foreground">{doctor.address}</p>

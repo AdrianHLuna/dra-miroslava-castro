@@ -73,11 +73,18 @@ export function baseGraph() {
       ...(hasRealPrice ? { priceRange: `$${doctor.consultationPrice} MXN` } : {}),
       ...(hasRealPaymentMethods ? { paymentAccepted: doctor.paymentMethods.join(", ") } : {}),
       isAcceptingNewPatients: doctor.acceptingNewPatients,
-      hasCredential: doctor.education.map((e) => ({
-        "@type": "EducationalOccupationalCredential",
-        credentialCategory: e.degree,
-        recognizedBy: { "@type": "CollegeOrUniversity", name: e.institution },
-      })),
+      hasCredential: [
+        ...doctor.education.map((e) => ({
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: e.degree,
+          recognizedBy: { "@type": "CollegeOrUniversity", name: e.institution },
+        })),
+        ...(doctor.competencies ?? []).map((c) => ({
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: c.title,
+          recognizedBy: { "@type": "Organization", name: c.institution },
+        })),
+      ],
       sameAs: doctor.sameAs || [],
       parentOrganization: { "@id": IDS.organization },
     },

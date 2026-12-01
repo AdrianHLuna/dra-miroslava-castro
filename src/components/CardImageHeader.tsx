@@ -32,7 +32,7 @@ export default function CardImageHeader({ src, alt, aspect = "video", badge }: C
     <div className="group relative">
       {typeof badge === "number" && (
         <span
-          className="absolute left-3 top-3 z-10 flex h-8 min-w-8 items-center justify-center rounded-full bg-background/90 px-2 text-xs font-bold text-primary shadow-sm backdrop-blur"
+          className="absolute left-3 top-3 z-10 flex h-8 min-w-8 items-center justify-center rounded-full bg-plum/90 px-2 text-xs font-bold text-plum-foreground shadow-sm ring-1 ring-primary/40 backdrop-blur"
           aria-hidden="true"
         >
           {String(badge).padStart(2, "0")}

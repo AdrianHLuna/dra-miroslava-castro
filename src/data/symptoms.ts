@@ -2,209 +2,243 @@ import type { Symptom } from "@/types/schema";
 
 export const symptoms: Symptom[] = [
   {
-    id: "sy-irritacion-vaginal",
-    slug: "irritacion-vaginal",
-    name: "Irritación Vaginal",
-    colloquialNames: ["ardor vaginal", "comezón vaginal"],
+    id: "sy-sangrado-uterino-anormal",
+    slug: "sangrado-uterino-anormal",
+    name: "Sangrado Uterino Anormal",
+    colloquialNames: ["regla muy abundante", "sangrado entre periodos", "hemorragia uterina"],
     description:
-      "La irritación vaginal es una sensación de ardor, comezón o molestia en la zona vaginal o vulvar, frecuentemente asociada a cambios en el flujo vaginal. Es uno de los motivos de consulta ginecológica más comunes y suele responder bien al tratamiento una vez identificada su causa específica.",
+      "El sangrado uterino anormal engloba cualquier alteración en el volumen, la duración o la frecuencia de la menstruación: periodos con flujo muy abundante o coágulos, sangrado que dura más de una semana, manchado entre periodos o cualquier sangrado que ocurra después de la menopausia.",
     causes: [
-      "Infecciones vaginales por hongos o bacterias",
-      "Reacción a jabones, duchas vaginales o productos de higiene íntima",
-      "Sequedad vaginal relacionada con la menopausia",
-      "Roce por ropa interior poco transpirable",
+      "Miomatosis uterina",
+      "Adenomiosis uterina",
+      "Pólipos endometriales o cervicales",
+      "Desequilibrios hormonales o lesiones cervicales",
     ],
     alarmSigns: [
-      "Irritación acompañada de fiebre o dolor pélvico intenso",
-      "Lesiones, llagas o ampollas visibles en la zona",
-      "Sangrado no relacionado con la menstruación",
+      "Necesidad de cambiar toalla o copa cada hora durante varias horas seguidas",
+      "Mareo, palidez marcada, falta de aire o fatiga intensa asociada al sangrado",
+      "Cualquier sangrado vaginal después de confirmada la menopausia",
     ],
     whyConsult:
-      "Una irritación vaginal persistente o recurrente amerita valoración ginecológica para identificar el microorganismo o la causa exacta, ya que el tratamiento varía según se trate de una infección por hongos, bacterias u otra causa.",
+      "El sangrado uterino anormal tiene causas estructurales y hormonales bien identificables mediante ecografía ginecológica y estudio endometrial, y atenderlo a tiempo previene la anemia crónica.",
     faqs: [
       {
-        question: "¿La irritación vaginal siempre es por una infección?",
+        question: "¿Qué estudios se hacen en consulta por sangrado uterino anormal?",
         answer:
-          "No siempre. También puede deberse a productos de higiene irritantes, sequedad vaginal en la menopausia o roce por ropa poco transpirable, por lo que la valoración ayuda a identificar la causa real.",
+          "Habitualmente se inicia con historia clínica, exploración, ecografía ginecológica y, cuando está indicado, estudios hormonales o biopsia de endometrio.",
       },
       {
-        question: "¿Es seguro automedicarse para la irritación vaginal?",
+        question: "¿Un manchado después de la menopausia también cuenta como sangrado uterino anormal?",
         answer:
-          "No se recomienda, ya que tratar la causa equivocada puede prolongar la molestia o enmascarar el diagnóstico correcto; lo recomendable es una valoración antes de iniciar cualquier tratamiento.",
+          "Sí, y siempre debe revisarse en consulta ginecológica aunque haya sido escaso o de un solo día.",
       },
     ],
-    relatedConditions: ["d-infecciones-vaginales"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/irritacion-vaginal.jpg",
+    relatedConditions: [
+      "d-miomatosis-uterina",
+      "d-adenomiosis-y-polipos-uterinos",
+      "d-vph-cervical-y-verrugas-vulvares",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/periodos-con-flujo-intenso.jpg",
     seo: {
-      title: "Irritación Vaginal | Ginecóloga en CDMX",
+      title: "Sangrado Uterino Anormal | Ginecóloga en CDMX",
       description:
-        "Ardor o comezón vaginal pueden tener distintas causas. Diagnóstico con la Dra. Miroslava Castro en Ciudad de México.",
-      keywords: ["irritación vaginal CDMX", "ardor vaginal causas", "ginecóloga irritación"],
+        "Diagnóstico de sangrado uterino anormal, periodos abundantes, miomas, pólipos y adenomiosis con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "sangrado uterino anormal CDMX",
+        "sangrado menstrual abundante",
+        "ginecóloga sangrado uterino",
+      ],
     },
   },
   {
-    id: "sy-dolor-al-orinar",
-    slug: "dolor-al-orinar",
-    name: "Dolor al Orinar",
-    colloquialNames: ["ardor al orinar", "dolor para orinar"],
+    id: "sy-sequedad-vaginal",
+    slug: "sequedad-vaginal",
+    name: "Sequedad de Vagina",
+    colloquialNames: ["resequedad vaginal", "falta de lubricación", "atrofia vaginal"],
     description:
-      "El dolor o ardor al orinar es una molestia frecuente en mujeres, habitualmente relacionada con infecciones de vías urinarias, aunque también puede presentarse en condiciones sin infección activa, como la cistitis intersticial. Identificar si existe o no una infección real es el primer paso para un tratamiento adecuado.",
+      "La sequedad de vagina es la pérdida de hidratación, grosor y elasticidad natural de la mucosa vulvovaginal. Es muy frecuente en la menopausia y perimenopausia por la disminución de estrógenos, aunque también puede presentarse en otras etapas, provocando ardor diario, roce incómodo y dolor durante las relaciones sexuales.",
     causes: [
-      "Infección de vías urinarias",
-      "Infecciones urinarias recurrentes",
-      "Cistitis intersticial (vejiga dolorosa)",
-      "Irritación vaginal que se extiende a la zona uretral",
+      "Síndrome genitourinario de la menopausia (baja de estrógenos)",
+      "Tratamientos hormonales o medicamentos que disminuyen la lubricación",
+      "Uso de jabones irritantes o duchas vaginales que alteran la mucosa",
     ],
     alarmSigns: [
-      "Dolor al orinar con fiebre o dolor en la espalda baja/costado",
-      "Sangre visible en la orina",
-      "Dolor intenso que impide orinar por completo",
+      "Sequedad acompañada de fisuras o sangrado al roce",
+      "Dolor intenso que impide las relaciones sexuales o la revisión ginecológica",
+      "Ardor urinario o infecciones urinarias repetidas asociadas",
     ],
     whyConsult:
-      "El dolor al orinar persistente, recurrente o acompañado de fiebre debe valorarse para confirmar si existe una infección activa, descartar complicaciones como una infección que haya ascendido al riñón, o identificar una causa no infecciosa como la cistitis intersticial.",
+      "A diferencia de los bochornos, la sequedad vaginal no suele quitarse sola con el tiempo; hoy existen hidratantes especializados, terapias locales y rejuvenecimiento vaginal funcional que devuelven el confort a la mucosa.",
     faqs: [
       {
-        question: "¿El dolor al orinar siempre significa infección urinaria?",
+        question: "¿Basta con usar un lubricante comercial para la sequedad vaginal?",
         answer:
-          "No siempre. Puede deberse a una infección urinaria, pero también a condiciones como la cistitis intersticial, donde los cultivos de orina son negativos y el manejo es distinto.",
+          "El lubricante solo ayuda de forma momentánea durante la relación sexual, pero no restaura el grosor ni la hidratación diaria del tejido; en consulta se indica tratamiento regenerativo o trófico de fondo.",
       },
       {
-        question: "¿Tomar muchos líquidos quita el dolor al orinar?",
+        question: "¿La sequedad vaginal tiene relación con las infecciones urinarias?",
         answer:
-          "Puede ayudar a diluir la orina y aliviar ligeramente la molestia, pero no sustituye el tratamiento específico una vez identificada la causa real.",
+          "Sí. Cuando la mucosa vaginal y uretral se adelgaza por falta de estrógenos, pierde su flora protectora y se vuelve mucho más propensa a infecciones urinarias de repetición.",
       },
     ],
-    relatedConditions: ["d-cistitis-intersticial", "d-infecciones-urinarias-recurrentes"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/dolor-al-orinar.jpg",
+    relatedConditions: ["d-menopausia", "d-infecciones-urinarias-recurrentes"],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/sequedad-vaginal.jpg",
     seo: {
-      title: "Dolor al Orinar | Urología Ginecológica CDMX",
+      title: "Sequedad de Vagina | Tratamiento Uroginecológico CDMX",
       description:
-        "El ardor al orinar puede o no ser una infección. Diagnóstico certero con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["dolor al orinar mujer", "ardor al orinar CDMX", "urología ginecológica"],
+        "Tratamiento médico y regenerativo para la sequedad vaginal en la menopausia y edad reproductiva con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "sequedad de vagina tratamiento",
+        "resequedad vaginal menopausia CDMX",
+        "uroginecóloga sequedad vaginal",
+      ],
     },
   },
   {
-    id: "sy-ciclos-irregulares",
-    slug: "ciclos-irregulares",
-    name: "Ciclos Irregulares",
-    colloquialNames: ["periodos irregulares", "menstruación irregular"],
+    id: "sy-dispareunia",
+    slug: "dispareunia",
+    name: "Dispareunia (Dolor en Relaciones Sexuales)",
+    colloquialNames: ["dolor al tener relaciones sexuales", "coito doloroso"],
     description:
-      "Los ciclos menstruales irregulares son variaciones importantes en la duración o la frecuencia del periodo menstrual, fuera del rango considerado normal. Pueden relacionarse con causas hormonales, como el síndrome de ovario poliquístico, o presentarse de forma transitoria en distintas etapas de la vida reproductiva.",
+      "La dispareunia es el dolor persistente o recurrente antes, durante o después de las relaciones sexuales. Puede sentirse a la entrada de la vagina (superficial) —frecuente en sequedad vaginal, hipertonía de piso pélvico, vaginismo o bartolinitis— o en el fondo de la pelvis (profunda), característica de padecimientos como endometriosis o adenomiosis.",
     causes: [
-      "Síndrome de ovario poliquístico",
-      "Cambios hormonales en la adolescencia o cerca de la menopausia",
-      "Estrés físico o emocional importante",
-      "Alteraciones de peso significativas",
+      "Hipertonía de piso pélvico y vaginismo",
+      "Sequedad y atrofia vaginal (menopausia)",
+      "Endometriosis o adenomiosis (dolor profundo)",
+      "Infecciones vulvovaginales o inflamación de la glándula de Bartolino",
     ],
     alarmSigns: [
-      "Ausencia de menstruación por más de 3 meses sin embarazo",
-      "Sangrado muy abundante o prolongado junto con la irregularidad",
-      "Dolor pélvico intenso asociado",
+      "Dolor acompañado de sangrado vaginal después de la relación sexual",
+      "Espasmo muscular que impide por completo la penetración",
+      "Dolor pélvico agudo o fiebre asociada",
     ],
     whyConsult:
-      "La irregularidad menstrual persistente debe valorarse para identificar su causa hormonal de fondo, especialmente cuando se asocia a otros síntomas como acné, exceso de vello o dificultad para embarazarse.",
+      "Tener dolor durante las relaciones sexuales nunca es normal. Identificar si el origen es muscular (piso pélvico), mucoso (sequedad) o pélvico profundo (endometriosis) permite indicar el tratamiento específico.",
     faqs: [
       {
-        question: "¿Los ciclos irregulares siempre indican síndrome de ovario poliquístico?",
+        question: "¿Por qué es importante distinguir si el dolor es a la entrada o profundo?",
         answer:
-          "No siempre, pero es una de las causas más frecuentes; el estrés, los cambios de peso y las transiciones hormonales naturales también pueden irregularizar el ciclo.",
+          "Porque orienta directamente al diagnóstico: el dolor superficial suele deberse a sequedad, infecciones o contractura del piso pélvico, mientras que el dolor profundo apunta a útero, ovarios o endometriosis.",
       },
       {
-        question: "¿Es normal tener ciclos irregulares en la adolescencia?",
+        question: "¿La dispareunia empeora con el tiempo si no se atiende?",
         answer:
-          "Es relativamente frecuente en los primeros años tras la primera menstruación mientras el eje hormonal madura, pero si persiste por varios años conviene una valoración.",
+          "Con frecuencia sí, porque la anticipación del dolor genera mayor contracción refleja del piso pélvico (hipertonía secundaria), cerrando un círculo vicioso que conviene romper con tratamiento.",
       },
     ],
-    relatedConditions: ["d-sindrome-de-ovario-poliquistico"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/ciclos-irregulares.jpg",
+    relatedConditions: [
+      "d-disfuncion-de-piso-pelvico-y-vaginismo",
+      "d-menopausia",
+      "d-endometriosis",
+      "d-bartolinitis-e-infecciones-vaginales",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/dispareunia.jpg",
     seo: {
-      title: "Ciclos Menstruales Irregulares | CDMX",
+      title: "Dispareunia: Dolor en Relaciones Sexuales | CDMX",
       description:
-        "Periodos irregulares pueden tener causa hormonal. Diagnóstico con la Dra. Miroslava Castro en Ciudad de México.",
-      keywords: ["ciclos irregulares causas", "periodos irregulares CDMX", "ginecóloga ciclo menstrual"],
+        "Valoración uroginecológica y ginecológica de la dispareunia y el vaginismo con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: [
+        "dispareunia tratamiento CDMX",
+        "dolor en relaciones sexuales ginecóloga",
+        "vaginismo y dispareunia",
+      ],
     },
   },
   {
-    id: "sy-bochornos",
-    slug: "bochornos",
-    name: "Bochornos",
-    colloquialNames: ["sofocos", "calores"],
+    id: "sy-deseo-sexual-disminuido",
+    slug: "deseo-sexual-disminuido",
+    name: "Deseo Sexual Disminuido",
+    colloquialNames: ["baja de libido", "falta de apetito sexual"],
     description:
-      "Los bochornos son episodios repentinos de calor intenso, generalmente en la cara, el cuello y el pecho, acompañados a veces de sudoración y enrojecimiento de la piel. Son uno de los síntomas más característicos de la transición menopáusica, aunque también pueden presentarse por otras causas hormonales.",
+      "El deseo sexual disminuido que genera malestar personal o en la vida de pareja tiene con frecuencia factores biológicos y ginecológicos tratables: desde los cambios hormonales de la perimenopausia y menopausia, hasta la presencia de dolor o sequedad vaginal que hace que el cuerpo evite la intimidad.",
     causes: [
-      "Climaterio y menopausia",
-      "Menopausia quirúrgica tras la extirpación de los ovarios",
-      "Tratamientos oncológicos que afectan la función ovárica",
+      "Transición menopáusica y disminución de estrógenos y andrógenos",
+      "Presencia de dolor (dispareunia) o sequedad vaginal no tratada",
+      "Fatiga crónica y alteraciones del sueño por bochornos nocturnos",
+      "Efecto secundario de algunos medicamentos",
     ],
     alarmSigns: [
-      "Bochornos acompañados de palpitaciones intensas o dolor en el pecho",
-      "Sudoración nocturna profusa que interrumpe el sueño de forma importante",
+      "Disminución del deseo acompañada de dolor o ardor en cada intento de relación sexual",
+      "Asociación con tristeza persistente, fatiga severa o síntomas de menopausia no controlada",
     ],
     whyConsult:
-      "Cuando los bochornos afectan de forma importante la calidad de vida o el sueño, existen tratamientos —hormonales y no hormonales— que pueden reducir su frecuencia e intensidad de forma significativa.",
+      "En la consulta ginecológica y uroginecológica se abordan sin tabúes las causas físicas y hormonales del deseo sexual disminuido —incluyendo resolver primero cualquier dolor o sequedad— para ofrecer opciones médicas reales.",
     faqs: [
       {
-        question: "¿Cuánto tiempo duran los bochornos de la menopausia?",
+        question: "¿El dolor o la sequedad vaginal pueden apagar el deseo sexual?",
         answer:
-          "Su duración varía de mujer a mujer; en algunas desaparecen en uno o dos años, mientras que en otras pueden persistir varios años más, lo que justifica buscar tratamiento si son muy molestos.",
+          "Totalmente. Cuando las relaciones sexuales causan molestia o ardor, es una respuesta natural que el deseo disminuya; al resolver el dolor y restaurar el tejido, la respuesta sexual suele mejorar.",
       },
       {
-        question: "¿Los bochornos se pueden tratar sin hormonas?",
+        question: "¿Se puede tratar médicamente la baja de deseo en la menopausia?",
         answer:
-          "Sí, existen alternativas no hormonales efectivas para mujeres que no son candidatas a terapia hormonal o prefieren evitarla.",
+          "Sí. Tras una valoración integral, se pueden ajustar terapias hormonales, tratamientos locales y medidas integrales seguras para cada paciente.",
       },
     ],
-    relatedConditions: ["d-menopausia"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/bochornos.jpg",
-    seo: {
-      title: "Bochornos | Síntomas de la Menopausia CDMX",
-      description:
-        "Los bochornos son el síntoma más característico de la menopausia. Tratamiento con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["bochornos menopausia", "sofocos tratamiento CDMX", "ginecóloga menopausia"],
-    },
-  },
-  {
-    id: "sy-alteraciones-en-el-estado-de-animo",
-    slug: "alteraciones-en-el-estado-de-animo",
-    name: "Alteraciones en el Estado de Ánimo",
-    colloquialNames: ["cambios de humor", "irritabilidad"],
-    description:
-      "Las alteraciones en el estado de ánimo —irritabilidad, tristeza o cambios de humor más marcados de lo habitual— son frecuentes durante la transición menopáusica debido a las fluctuaciones hormonales, y también pueden presentarse de forma cíclica relacionadas con el ciclo menstrual.",
-    causes: [
-      "Fluctuaciones hormonales del climaterio y la menopausia",
-      "Alteraciones del sueño asociadas a bochornos nocturnos",
-      "Síndrome premenstrual",
-    ],
-    alarmSigns: [
-      "Tristeza persistente que interfiere con la vida diaria",
-      "Pensamientos de desesperanza o de hacerse daño",
-    ],
-    whyConsult:
-      "Cuando los cambios de ánimo son intensos o persistentes, vale la pena una valoración que distinga si el origen es hormonal —y por tanto tratable desde ese ángulo— o si requiere además apoyo en salud mental.",
-    faqs: [
-      {
-        question: "¿Por qué la menopausia afecta el estado de ánimo?",
-        answer:
-          "Las fluctuaciones de estrógeno influyen en neurotransmisores relacionados con el ánimo, y además las alteraciones del sueño por los bochornos nocturnos contribuyen a la irritabilidad y el cansancio.",
-      },
-      {
-        question: "¿El tratamiento hormonal mejora el ánimo en la menopausia?",
-        answer:
-          "En muchas mujeres sí ayuda, especialmente cuando el cambio de ánimo está ligado a bochornos y mala calidad de sueño; la valoración individual define si es la opción adecuada.",
-      },
-    ],
-    relatedConditions: ["d-menopausia"],
-    lastReviewed: "2026-11-23",
+    relatedConditions: ["d-menopausia", "d-disfuncion-de-piso-pelvico-y-vaginismo"],
+    lastReviewed: "2026-11-30",
     image: "/images/symptoms/alteraciones-en-el-estado-de-animo.jpg",
     seo: {
-      title: "Cambios de Ánimo en la Menopausia | CDMX",
+      title: "Deseo Sexual Disminuido en la Mujer | Ginecóloga CDMX",
       description:
-        "Irritabilidad y cambios de humor pueden relacionarse con la menopausia. Acompañamiento con la Dra. Miroslava Castro.",
-      keywords: ["cambios de ánimo menopausia", "irritabilidad menopausia CDMX", "ginecóloga menopausia"],
+        "Valoración médica y hormonal del deseo sexual disminuido, menopausia y salud íntima con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "deseo sexual disminuido mujer",
+        "baja libido menopausia CDMX",
+        "ginecóloga salud sexual",
+      ],
+    },
+  },
+  {
+    id: "sy-disfuncion-del-vaciamiento",
+    slug: "disfuncion-del-vaciamiento",
+    name: "Disfunción del Vaciamiento Vesical",
+    colloquialNames: ["sensación de no vaciar la vejiga", "chorro de orina débil o cortado"],
+    description:
+      "La disfunción del vaciamiento vesical es la dificultad para vaciar la vejiga de manera fluida y completa. Se manifiesta como un chorro urinario lento, intermitente, necesidad de pujar para orinar o la sensación de que queda orina adentro apenas unos minutos después de salir del baño.",
+    causes: [
+      "Prolapso de órganos pélvicos que acoda o comprime la uretra",
+      "Hipertonía o falta de relajación del piso pélvico al momento de orinar",
+      "Disminución de la fuerza contráctil del músculo de la vejiga",
+    ],
+    alarmSigns: [
+      "Incapacidad total para orinar acompañada de dolor en el bajo vientre (retención aguda)",
+      "Infecciones urinarias de repetición por orina residual acumulada",
+      "Necesidad de presionar el bulto vaginal con los dedos para lograr vaciar la vejiga",
+    ],
+    whyConsult:
+      "Cuando la vejiga no se vacía bien, la orina residual favorece infecciones urinarias repetidas y sobrecarga vesical; en consulta uroginecológica se mide el vaciamiento y se corrige la causa mecánica o muscular.",
+    faqs: [
+      {
+        question: "¿Por qué un prolapso dificulta vaciar la vejiga?",
+        answer:
+          "Porque al descender la vejiga o el útero se puede doblar el conducto uretral como una manguera plegada, impidiendo que la orina salga por completo.",
+      },
+      {
+        question: "¿Es bueno hacer fuerza con el abdomen para terminar de orinar?",
+        answer:
+          "No se recomienda pujar de forma crónica, ya que aumenta la presión sobre el piso pélvico; lo indicado es identificar y tratar la causa del vaciamiento incompleto.",
+      },
+    ],
+    relatedConditions: [
+      "d-prolapso-de-organos-pelvicos",
+      "d-disfuncion-de-piso-pelvico-y-vaginismo",
+      "d-infecciones-urinarias-recurrentes",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/disfuncion-del-vaciamiento.jpg",
+    seo: {
+      title: "Disfunción del Vaciamiento Vesical | Uroginecología CDMX",
+      description:
+        "Evaluación y tratamiento del vaciamiento vesical incompleto, chorro débil y orina residual con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "disfunción del vaciamiento vesical",
+        "sensación de no vaciar la vejiga",
+        "uroginecología CDMX",
+      ],
     },
   },
   {
@@ -213,381 +247,271 @@ export const symptoms: Symptom[] = [
     name: "Necesidad de Orinar con Frecuencia",
     colloquialNames: ["ir muy seguido al baño", "urgencia urinaria"],
     description:
-      "La necesidad de orinar con frecuencia, de día o de noche, puede deberse a distintas causas urológicas, desde una infección urinaria hasta la vejiga hiperactiva o la incontinencia urinaria. Cuando se acompaña de urgencia intensa o escapes, suele ser el primer síntoma que lleva a buscar valoración especializada.",
+      "La necesidad de orinar con mucha frecuencia durante el día o levantarse varias veces en la noche para hacerlo es uno de los síntomas cardinales en uroginecología, frecuentemente ligado a vejiga hiperactiva, incontinencia urinaria de urgencia o infecciones urinarias de repetición.",
     causes: [
       "Vejiga hiperactiva",
       "Incontinencia urinaria de urgencia",
-      "Cistitis intersticial",
-      "Infecciones urinarias recurrentes",
+      "Infección urinaria de repetición",
+      "Vaciamiento incompleto que hace que la vejiga vuelva a llenarse rápido",
     ],
     alarmSigns: [
-      "Frecuencia urinaria con fiebre o dolor en el costado/espalda baja",
-      "Sangre en la orina",
-      "Dolor intenso al orinar asociado",
+      "Frecuencia urinaria acompañada de fiebre o dolor en la espalda baja",
+      "Presencia de sangre visible en la orina",
+      "Ardor intenso al orinar",
     ],
     whyConsult:
-      "La frecuencia urinaria aumentada que altera el sueño o la vida diaria amerita valoración urológica-ginecológica para identificar si se trata de vejiga hiperactiva, incontinencia, una infección o cistitis intersticial, ya que cada una tiene un manejo distinto.",
+      "Identificar si el aumento en la frecuencia se debe a una infección, a contracciones involuntarias de la vejiga o a un vaciamiento incompleto permite dar un tratamiento que devuelva el descanso y la tranquilidad.",
     faqs: [
       {
-        question: "¿Ir muy seguido al baño siempre es una infección urinaria?",
+        question: "¿Orinar muy seguido siempre es infección?",
         answer:
-          "No. Aunque es una causa frecuente, condiciones como la vejiga hiperactiva o la cistitis intersticial también provocan frecuencia urinaria sin que exista una infección activa.",
+          "No. Si los cultivos de orina son negativos y la urgencia persiste, suele tratarse de vejiga hiperactiva u otra condición funcional uroginecológica.",
       },
       {
-        question: "¿Levantarse varias veces en la noche a orinar es normal?",
+        question: "¿Cuántas veces es normal levantarse a orinar en la noche?",
         answer:
-          "No es lo más común a cualquier edad; aunque es más frecuente con los años, si ocurre varias veces por noche y afecta el descanso, conviene valorarlo.",
+          "Lo habitual es no levantarse o hacerlo a lo sumo una vez; despertar dos o más veces por noche de forma constante amerita valoración uroginecológica.",
       },
     ],
     relatedConditions: [
-      "d-incontinencia-urinaria",
       "d-vejiga-hiperactiva",
-      "d-cistitis-intersticial",
+      "d-incontinencia-urinaria",
       "d-infecciones-urinarias-recurrentes",
     ],
-    lastReviewed: "2026-11-23",
+    lastReviewed: "2026-11-30",
     image: "/images/symptoms/necesidad-de-orinar-con-frecuencia.jpg",
     seo: {
-      title: "Necesidad de Orinar con Frecuencia | Urología Ginecológica",
+      title: "Necesidad de Orinar con Frecuencia | Uroginecología CDMX",
       description:
-        "Ir al baño muy seguido puede tener varias causas urológicas. Diagnóstico con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["orinar con frecuencia mujer", "urgencia urinaria CDMX", "urología ginecológica"],
+        "Diagnóstico de frecuencia y urgencia urinaria en la mujer con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: ["orinar con frecuencia mujer", "urgencia urinaria CDMX", "uroginecología"],
+    },
+  },
+  {
+    id: "sy-dolor-al-orinar",
+    slug: "dolor-al-orinar",
+    name: "Dolor al Orinar",
+    colloquialNames: ["ardor al orinar", "disuria"],
+    description:
+      "El dolor o ardor al orinar (disuria) es el síntoma más representativo de las infecciones de vías urinarias, pero cuando se presenta de manera repetida requiere estudiar factores uroginecológicos predisponentes o inflamación vulvovaginal y uretral asociada.",
+    causes: [
+      "Infección urinaria aguda o de repetición",
+      "Atrofia y sequedad urogenital de la menopausia",
+      "Vulvovaginitis que irrita el meato uretral al paso de la orina",
+    ],
+    alarmSigns: [
+      "Dolor al orinar con fiebre, escalofríos o dolor lumbar",
+      "Sangre visible en la orina",
+      "Retención o imposibilidad para orinar",
+    ],
+    whyConsult:
+      "Valorar el dolor al orinar permite tratar el episodio de forma dirigida y, si se trata de infecciones de repetición, implementar un protocolo preventivo para evitar nuevas recaídas.",
+    faqs: [
+      {
+        question: "¿Por qué a veces siento ardor al orinar si el cultivo sale negativo?",
+        answer:
+          "Puede ocurrir cuando existe irritación vulvar, infección vaginal o sequedad severa de la mucosa en la menopausia, que arde al contacto con la orina.",
+      },
+      {
+        question: "¿Qué debo hacer si el ardor al orinar regresa cada mes?",
+        answer:
+          "Acudir a valoración uroginecológica antes de iniciar otro antibiótico por cuenta propia, para identificar por qué se están repitiendo los episodios.",
+      },
+    ],
+    relatedConditions: [
+      "d-infecciones-urinarias-recurrentes",
+      "d-bartolinitis-e-infecciones-vaginales",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/dolor-al-orinar.jpg",
+    seo: {
+      title: "Dolor al Orinar en la Mujer | Uroginecología CDMX",
+      description:
+        "Diagnóstico y tratamiento del ardor al orinar e infecciones urinarias de repetición con la Dra. Miroslava Castro en CDMX.",
+      keywords: ["dolor al orinar mujer", "ardor al orinar CDMX", "uroginecología"],
     },
   },
   {
     id: "sy-presion-pelvica",
     slug: "presion-pelvica",
-    name: "Presión Pélvica",
-    colloquialNames: ["pesadez pélvica", "peso en la pelvis"],
+    name: "Presión Pélvica o Sensación de Bulto",
+    colloquialNames: ["pesadez pélvica", "sensación de bulto vaginal", "peso en el bajo vientre"],
     description:
-      "La presión o pesadez pélvica es una sensación de peso, plenitud o presión en la parte baja del abdomen y la pelvis, que puede tener múltiples causas ginecológicas o urológicas, desde miomas y quistes ováricos hasta el prolapso de órganos pélvicos.",
+      "La sensación de presión, pesadez o bulto en la zona pélvica o vaginal es un síntoma muy frecuente tanto en el prolapso de órganos pélvicos (donde suele acentuarse al final del día o al estar de pie) como en el crecimiento de miomas uterinos o quistes de ovario.",
     causes: [
-      "Miomatosis uterina",
-      "Quistes ováricos",
       "Prolapso de órganos pélvicos",
-      "Endometriosis",
-      "Cistitis intersticial",
+      "Miomatosis uterina o adenomiosis",
+      "Quistes de ovario",
+      "Hipertonía del piso pélvico o endometriosis",
     ],
     alarmSigns: [
-      "Presión pélvica de inicio súbito e intenso",
+      "Dolor o presión pélvica de inicio súbito y muy intenso",
+      "Bulto vaginal que sobresale e impide orinar con normalidad",
       "Presión acompañada de fiebre o sangrado abundante",
-      "Dificultad para orinar o evacuar de forma repentina",
     ],
     whyConsult:
-      "La presión pélvica persistente puede ser la primera manifestación de condiciones que requieren diagnóstico específico por ultrasonido, como miomas, quistes ováricos o endometriosis, o de un prolapso que se beneficia de tratamiento especializado.",
+      "Mediante la exploración uroginecológica y la ecografía en consultorio se distingue en minutos si la sensación de peso proviene de un prolapso del piso pélvico o del útero y los ovarios.",
     faqs: [
       {
-        question: "¿La presión pélvica siempre indica un problema grave?",
+        question: "¿Por qué siento más peso o un bulto por la tarde que por la mañana?",
         answer:
-          "No necesariamente, pero sí debe evaluarse, ya que puede tener varias causas benignas y tratables; el estudio por ultrasonido es clave para identificar el origen.",
+          "Es el comportamiento clásico del prolapso de órganos pélvicos: tras varias horas de pie, la gravedad acentúa el descenso y la sensación disminuye al acostarse.",
       },
       {
-        question: "¿La presión pélvica empeora al estar de pie mucho tiempo?",
+        question: "¿Un mioma o un quiste también pueden dar sensación de presión?",
         answer:
-          "Puede empeorar, especialmente cuando se relaciona con un prolapso de órganos pélvicos, donde la gravedad incrementa la sensación de peso durante el día.",
+          "Sí, cuando aumentan de volumen ocupan espacio en la pelvis y generan sensación de plenitud o compresión sobre la vejiga.",
       },
     ],
     relatedConditions: [
-      "d-endometriosis",
       "d-prolapso-de-organos-pelvicos",
       "d-miomatosis-uterina",
+      "d-adenomiosis-y-polipos-uterinos",
       "d-quistes-ovaricos",
-      "d-cistitis-intersticial",
+      "d-endometriosis",
+      "d-disfuncion-de-piso-pelvico-y-vaginismo",
     ],
-    lastReviewed: "2026-11-23",
+    lastReviewed: "2026-11-30",
     image: "/images/symptoms/presion-pelvica.jpg",
     seo: {
-      title: "Presión Pélvica | Diagnóstico en CDMX",
+      title: "Presión Pélvica y Sensación de Bulto | CDMX",
       description:
-        "La presión o pesadez pélvica puede tener varias causas ginecológicas. Diagnóstico con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["presión pélvica causas", "pesadez pélvica CDMX", "ginecóloga presión pélvica"],
+        "Evaluación de presión pélvica, prolapso, miomas y quistes de ovario con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: ["presión pélvica causas", "sensación de bulto vaginal", "uroginecóloga CDMX"],
     },
   },
   {
     id: "sy-calambres-menstruales",
     slug: "calambres-menstruales",
-    name: "Calambres Menstruales",
-    colloquialNames: ["cólicos menstruales", "dolor menstrual"],
+    name: "Calambres Menstruales Intensos",
+    colloquialNames: ["cólicos menstruales fuertes", "dismenorrea"],
     description:
-      "Los calambres o cólicos menstruales son el dolor tipo cólico en la parte baja del abdomen que ocurre antes o durante la menstruación. Un dolor leve a moderado es habitual, pero un dolor intenso que no mejora con analgésicos comunes puede ser señal de endometriosis u otra condición de fondo.",
+      "Los calambres o cólicos menstruales intensos que obligan a suspender actividades o que van empeorando con los años no deben considerarse normales: suelen ser la manifestación principal de endometriosis, adenomiosis o miomatosis uterina.",
     causes: [
-      "Contracciones uterinas normales durante la menstruación",
-      "Endometriosis",
+      "Endometriosis pélvica",
+      "Adenomiosis uterina",
       "Miomatosis uterina",
     ],
     alarmSigns: [
-      "Dolor menstrual tan intenso que impide las actividades cotidianas",
-      "Dolor que no mejora con analgésicos de uso común",
-      "Dolor pélvico que también aparece fuera del periodo menstrual",
+      "Dolor menstrual incapacitante que no responde a analgésicos",
+      "Dolor pélvico que persiste incluso cuando ya terminó la menstruación",
+      "Cólicos intensos acompañados de sangrado muy abundante con coágulos",
     ],
     whyConsult:
-      "Cuando el dolor menstrual es incapacitante o va en aumento con el tiempo, debe descartarse endometriosis u otra causa de fondo, ya que no es normal que el dolor menstrual impida la vida diaria.",
+      "Detectar la causa del dolor menstrual severo permite iniciar tratamientos específicos que controlan tanto el dolor como el sangrado y evitan que el cuadro progrese.",
     faqs: [
       {
-        question: "¿Qué tanto dolor menstrual se considera normal?",
+        question: "¿Cuándo un cólico menstrual deja de ser normal?",
         answer:
-          "Un dolor leve a moderado que responde a analgésicos comunes y no impide las actividades diarias es habitual; un dolor incapacitante no debe normalizarse y amerita valoración.",
+          "Cuando te impide hacer tu vida cotidiana, requiere dosis crecientes de analgésicos o se acompaña de dolor en las relaciones sexuales o sangrado abundante.",
       },
       {
-        question: "¿El dolor menstrual intenso siempre es endometriosis?",
+        question: "¿Qué diferencia hay entre el dolor por endometriosis y por adenomiosis?",
         answer:
-          "No siempre, pero es una de las causas más importantes a descartar cuando el dolor es intenso, progresivo o no responde al tratamiento habitual.",
+          "Ambas causan cólicos intensos; la adenomiosis suele acompañarse además de sangrado menstrual muy abundante y un útero globalmente engrosado en la ecografía.",
       },
     ],
-    relatedConditions: ["d-endometriosis"],
-    lastReviewed: "2026-11-23",
+    relatedConditions: [
+      "d-endometriosis",
+      "d-adenomiosis-y-polipos-uterinos",
+      "d-miomatosis-uterina",
+      "d-quistes-ovaricos",
+    ],
+    lastReviewed: "2026-11-30",
     image: "/images/symptoms/calambres-menstruales.jpg",
     seo: {
-      title: "Calambres Menstruales Intensos | CDMX",
+      title: "Calambres Menstruales Intensos | Ginecóloga CDMX",
       description:
-        "El dolor menstrual intenso no es normal. Diagnóstico y descarte de endometriosis con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["calambres menstruales intensos", "dolor menstrual CDMX", "ginecóloga dolor menstrual"],
+        "Diagnóstico de cólicos menstruales severos por endometriosis, adenomiosis o miomas con la Dra. Miroslava Castro en CDMX.",
+      keywords: ["calambres menstruales intensos", "cólicos fuertes endometriosis", "ginecóloga CDMX"],
     },
   },
   {
-    id: "sy-periodos-con-flujo-intenso",
-    slug: "periodos-con-flujo-intenso",
-    name: "Periodos con Flujo Intenso",
-    colloquialNames: ["sangrado menstrual abundante", "menstruación abundante"],
+    id: "sy-bochornos",
+    slug: "bochornos",
+    name: "Bochornos",
+    colloquialNames: ["sofocos", "calores de la menopausia"],
     description:
-      "Los periodos con flujo intenso o prolongado, más allá de lo que cada mujer considera su patrón habitual, son una de las causas más frecuentes de anemia en mujeres en edad reproductiva. Entre sus causas más comunes están los miomas uterinos y la endometriosis.",
+      "Los bochornos son oleadas repentinas de calor en rostro, cuello y pecho, a menudo seguidas de sudoración y despertares nocturnos. Son el síntoma vasomotor más frecuente de la transición menopáusica y suelen coexistir con cambios urogenitales como la sequedad vaginal.",
     causes: [
-      "Miomatosis uterina",
-      "Endometriosis",
-      "Alteraciones hormonales del ciclo",
+      "Descenso y fluctuación de estrógenos en el climaterio y la menopausia",
+      "Menopausia quirúrgica",
     ],
     alarmSigns: [
-      "Necesidad de cambiar la protección cada hora durante varias horas seguidas",
-      "Sangrado con coágulos grandes de forma repetida",
-      "Mareo, palidez o fatiga intensa asociada al sangrado",
+      "Sudoración nocturna que impide dormir de forma reparadora",
+      "Bochornos acompañados de palpitaciones intensas o malestar general marcado",
     ],
     whyConsult:
-      "El sangrado menstrual abundante sostenido puede llevar a anemia sin que la paciente lo note de inmediato, por lo que su evaluación —incluyendo descartar miomas u otras causas— es importante incluso si no genera otras molestias.",
+      "Existen tratamientos hormonales y no hormonales seguros que reducen drásticamente los bochornos y mejoran la calidad del sueño y el bienestar diario.",
     faqs: [
       {
-        question: "¿Cómo sé si mi periodo es 'demasiado' abundante?",
+        question: "¿Se pueden tratar los bochornos si no quiero o no puedo usar hormonas?",
         answer:
-          "Una señal práctica es necesitar cambiar la protección cada una o dos horas durante varias horas seguidas, o presentar coágulos grandes de forma repetida; eso ya se considera flujo intenso que amerita valoración.",
+          "Sí, hoy contamos con opciones no hormonales eficaces para disminuir la frecuencia e intensidad de los bochornos.",
       },
       {
-        question: "¿El sangrado abundante siempre es por miomas?",
+        question: "¿Los bochornos aparecen antes de que se retire por completo la regla?",
         answer:
-          "Los miomas son una causa frecuente, pero no la única; la endometriosis y otras alteraciones hormonales también pueden provocar sangrado menstrual abundante.",
+          "Sí, es muy común que inicien desde la perimenopausia, cuando los ciclos apenas comienzan a volverse irregulares.",
       },
     ],
-    relatedConditions: ["d-endometriosis", "d-miomatosis-uterina"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/periodos-con-flujo-intenso.jpg",
+    relatedConditions: ["d-menopausia"],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/bochornos.jpg",
     seo: {
-      title: "Periodos con Flujo Intenso | Ginecóloga CDMX",
+      title: "Bochornos y Menopausia | Ginecóloga en CDMX",
       description:
-        "El sangrado menstrual abundante puede causar anemia. Diagnóstico y tratamiento con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["sangrado menstrual abundante", "periodo abundante CDMX", "ginecóloga sangrado"],
+        "Tratamiento de bochornos y síntomas de la menopausia con la Dra. Miroslava Castro en Ciudad de México.",
+      keywords: ["bochornos menopausia", "sofocos tratamiento CDMX", "ginecóloga menopausia"],
     },
   },
   {
-    id: "sy-sangrado-entre-periodos",
-    slug: "sangrado-entre-periodos",
-    name: "Sangrado Entre Periodos",
-    colloquialNames: ["manchado intermenstrual", "sangrado fuera de regla"],
+    id: "sy-irritacion-vaginal",
+    slug: "irritacion-vaginal",
+    name: "Irritación, Dolor o Verrugas Vulvares",
+    colloquialNames: ["comezón vulvar", "bulto o verruga en la vulva", "ardor vaginal"],
     description:
-      "El sangrado entre periodos menstruales, también llamado sangrado intermenstrual, es cualquier sangrado vaginal que ocurre fuera de los días habituales de la menstruación. Puede relacionarse con miomas uterinos, alteraciones hormonales u otras causas que requieren identificarse.",
+      "La presencia de ardor, comezón, inflamación localizada (como en la bartolinitis) o pequeñas lesiones y verrugas en la vulva requiere revisión directa en consultorio para diferenciar entre una infección vulvovaginal, un quiste o absceso de la glándula de Bartolino o condilomas asociados a VPH.",
     causes: [
-      "Miomatosis uterina",
-      "Pólipos endometriales o cervicales",
-      "Alteraciones hormonales del ciclo",
+      "Infecciones vulvovaginales por hongos o bacterias",
+      "Inflamación o quiste de la glándula de Bartolino (bartolinitis)",
+      "Verrugas vulvares por Virus del Papiloma Humano (VPH)",
+      "Atrofia o dermatitis vulvar por productos irritantes",
     ],
     alarmSigns: [
-      "Sangrado abundante entre periodos",
-      "Sangrado después de la menopausia",
-      "Sangrado tras las relaciones sexuales de forma repetida",
+      "Aumento rápido de volumen y dolor intenso en uno de los labios vulvares que impide sentarse",
+      "Aparición de verrugas, úlceras o lesiones que no desaparecen",
+      "Inflamación vulvar acompañada de fiebre",
     ],
     whyConsult:
-      "Todo sangrado fuera del periodo menstrual habitual, y especialmente cualquier sangrado después de la menopausia, debe valorarse para identificar su origen, que puede ir desde miomas hasta otras causas que requieren estudio dirigido.",
+      "Evitar las cremas de libre venta y acudir a revisión permite dar el tratamiento exacto desde el inicio, ya sea antimicrobiano, tratamiento de verrugas vulvares o drenaje de bartolinitis.",
     faqs: [
       {
-        question: "¿Un manchado leve entre periodos es grave?",
+        question: "¿Por qué no debo aplicar cremas combinadas antes de ir a consulta?",
         answer:
-          "No siempre, pero cualquier sangrado fuera de lo habitual debe comentarse con la ginecóloga, sobre todo si se repite en varios ciclos o si ocurre después de la menopausia.",
+          "Porque las cremas con esteroides o mezclas de medicamentos pueden modificar el aspecto de las lesiones o empeorar infecciones como el VPH o los abscesos.",
       },
       {
-        question: "¿El sangrado después de la menopausia siempre es preocupante?",
+        question: "¿Un bulto doloroso en la entrada de la vagina siempre es una infección grave?",
         answer:
-          "Cualquier sangrado después de confirmada la menopausia debe evaluarse sin demora, ya que, aunque muchas causas son benignas, es importante descartar otras de mayor cuidado.",
+          "Con frecuencia corresponde a un quiste o bartolinitis de la glándula de Bartolino, que tiene resolución rápida con el manejo ginecológico adecuado.",
       },
     ],
-    relatedConditions: ["d-miomatosis-uterina"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/sangrado-entre-periodos.jpg",
+    relatedConditions: [
+      "d-bartolinitis-e-infecciones-vaginales",
+      "d-vph-cervical-y-verrugas-vulvares",
+    ],
+    lastReviewed: "2026-11-30",
+    image: "/images/symptoms/irritacion-vaginal.jpg",
     seo: {
-      title: "Sangrado Entre Periodos | Ginecóloga CDMX",
+      title: "Irritación, Bartolinitis y Verrugas Vulvares | CDMX",
       description:
-        "El sangrado fuera del periodo menstrual debe evaluarse. Diagnóstico con la Dra. Miroslava Castro en Ciudad de México.",
-      keywords: ["sangrado entre periodos", "manchado intermenstrual CDMX", "ginecóloga sangrado"],
-    },
-  },
-  {
-    id: "sy-fatiga",
-    slug: "fatiga",
-    name: "Fatiga",
-    colloquialNames: ["cansancio extremo", "agotamiento"],
-    description:
-      "La fatiga persistente, más allá del cansancio habitual, puede tener un origen ginecológico frecuentemente pasado por alto: la anemia por sangrado menstrual abundante —como en la miomatosis uterina— o las alteraciones del sueño propias de la menopausia.",
-    causes: [
-      "Anemia por sangrado menstrual abundante (miomatosis uterina)",
-      "Alteraciones del sueño por bochornos nocturnos en la menopausia",
-      "Alteraciones hormonales en general",
-    ],
-    alarmSigns: [
-      "Fatiga acompañada de palidez marcada o mareo frecuente",
-      "Fatiga con sangrado menstrual abundante simultáneo",
-    ],
-    whyConsult:
-      "Cuando la fatiga se acompaña de sangrado menstrual abundante o de síntomas de menopausia, vale la pena una valoración ginecológica, ya que tratar la causa de fondo —anemia o bochornos nocturnos— suele mejorar la energía de forma notable.",
-    faqs: [
-      {
-        question: "¿Puede un periodo abundante causar fatiga?",
-        answer:
-          "Sí. El sangrado menstrual abundante y sostenido puede provocar anemia por deficiencia de hierro, cuya manifestación principal es precisamente la fatiga y el cansancio excesivo.",
-      },
-      {
-        question: "¿La fatiga de la menopausia mejora con tratamiento?",
-        answer:
-          "En muchos casos sí, especialmente cuando se trata el origen: mejorar la calidad del sueño alterado por los bochornos nocturnos suele traducirse en más energía durante el día.",
-      },
-    ],
-    relatedConditions: ["d-menopausia", "d-miomatosis-uterina"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/fatiga.jpg",
-    seo: {
-      title: "Fatiga y Cansancio en la Mujer | CDMX",
-      description:
-        "La fatiga puede tener origen ginecológico: anemia por sangrado abundante o menopausia. Diagnóstico con la Dra. Miroslava Castro.",
-      keywords: ["fatiga mujer causas", "cansancio menopausia CDMX", "anemia por sangrado menstrual"],
-    },
-  },
-  {
-    id: "sy-falta-de-menstruacion",
-    slug: "falta-de-menstruacion",
-    name: "Falta de Menstruación",
-    colloquialNames: ["amenorrea", "ausencia de regla"],
-    description:
-      "La falta de menstruación, o amenorrea, es la ausencia de periodos menstruales en una mujer en edad reproductiva que previamente menstruaba con regularidad, o la ausencia prolongada de ciclos. Entre sus causas ginecológicas más frecuentes están el síndrome de ovario poliquístico y el inicio de la transición menopáusica.",
-    causes: [
-      "Síndrome de ovario poliquístico",
-      "Inicio de la transición menopáusica",
-      "Embarazo",
-      "Alteraciones de peso importantes o estrés físico extremo",
-    ],
-    alarmSigns: [
-      "Ausencia de menstruación por más de 3 meses sin explicación clara",
-      "Falta de menstruación acompañada de dolor pélvico intenso",
-    ],
-    whyConsult:
-      "La ausencia de menstruación por varios meses, descartado el embarazo, debe evaluarse para identificar su causa hormonal, ya que condiciones como el síndrome de ovario poliquístico tienen tratamiento específico.",
-    faqs: [
-      {
-        question: "¿Cuánto tiempo sin periodo ya se considera amenorrea?",
-        answer:
-          "Generalmente se considera cuando han pasado 3 meses o más sin menstruación en una mujer que previamente tenía ciclos regulares, sin que el embarazo explique la ausencia.",
-      },
-      {
-        question: "¿La falta de menstruación siempre es por síndrome de ovario poliquístico?",
-        answer:
-          "No siempre; también puede deberse al inicio de la transición menopáusica, cambios de peso importantes o estrés físico extremo, por lo que la causa debe identificarse de forma individual.",
-      },
-    ],
-    relatedConditions: ["d-menopausia", "d-sindrome-de-ovario-poliquistico"],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/falta-de-menstruacion.jpg",
-    seo: {
-      title: "Falta de Menstruación (Amenorrea) | CDMX",
-      description:
-        "La ausencia de periodos menstruales tiene causas identificables. Diagnóstico con la Dra. Miroslava Castro en Ciudad de México.",
-      keywords: ["falta de menstruación causas", "amenorrea CDMX", "ginecóloga amenorrea"],
-    },
-  },
-  {
-    id: "sy-mamas-sensibles",
-    slug: "mamas-sensibles",
-    name: "Mamas Sensibles",
-    colloquialNames: ["senos sensibles", "dolor de mamas"],
-    description:
-      "La sensibilidad o dolor en las mamas (mastalgia) es una molestia frecuente relacionada en la mayoría de los casos con los cambios hormonales normales del ciclo menstrual, el embarazo o la perimenopausia, aunque también puede requerir descartar otras causas si es persistente o unilateral.",
-    causes: [
-      "Cambios hormonales premenstruales",
-      "Embarazo",
-      "Fluctuaciones hormonales de la perimenopausia",
-    ],
-    alarmSigns: [
-      "Bulto nuevo y palpable en la mama",
-      "Dolor localizado en un solo punto que no cambia con el ciclo",
-      "Secreción anormal por el pezón",
-      "Cambios en la piel de la mama (hoyuelos, enrojecimiento)",
-    ],
-    whyConsult:
-      "La sensibilidad mamaria cíclica relacionada con el periodo rara vez es motivo de preocupación, pero cualquier bulto nuevo, dolor localizado persistente o cambio en la piel de la mama debe valorarse sin demora.",
-    faqs: [
-      {
-        question: "¿Es normal que las mamas duelan antes de la regla?",
-        answer:
-          "Sí, es uno de los síntomas premenstruales más comunes, relacionado con los cambios hormonales normales del ciclo, y suele mejorar al iniciar la menstruación.",
-      },
-      {
-        question: "¿Cuándo el dolor de mamas ya no es normal?",
-        answer:
-          "Cuando es constante, se localiza en un solo punto sin relación con el ciclo, o se acompaña de un bulto palpable o cambios en la piel, es momento de una valoración médica.",
-      },
-    ],
-    relatedConditions: [],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/mamas-sensibles.jpg",
-    seo: {
-      title: "Mamas Sensibles | Ginecóloga en CDMX",
-      description:
-        "El dolor de mamas suele ser hormonal, pero algunas señales ameritan valoración. Consulta con la Dra. Miroslava Castro en CDMX.",
-      keywords: ["mamas sensibles causas", "dolor de senos CDMX", "ginecóloga mastalgia"],
-    },
-  },
-  {
-    id: "sy-nauseas-constantes",
-    slug: "nauseas-constantes",
-    name: "Náuseas Constantes",
-    colloquialNames: ["asco frecuente", "malestar estomacal persistente"],
-    description:
-      "Las náuseas constantes, especialmente en una mujer en edad reproductiva, son con frecuencia uno de los primeros signos de embarazo, aunque también pueden tener otras causas. Cuando son intensas o persistentes, ameritan valoración para confirmar su origen y, en su caso, iniciar el seguimiento adecuado.",
-    causes: [
-      "Embarazo en etapas tempranas",
-      "Cambios hormonales del ciclo menstrual",
-      "Otras causas digestivas no ginecológicas",
-    ],
-    alarmSigns: [
-      "Náuseas que impiden mantener cualquier alimento o líquido",
-      "Náuseas con dolor abdominal intenso",
-      "Signos de deshidratación (mareo intenso, orina muy escasa)",
-    ],
-    whyConsult:
-      "Las náuseas constantes en una mujer en edad reproductiva deben valorarse considerando primero la posibilidad de un embarazo, y si este se descarta, explorar otras causas hormonales o digestivas.",
-    faqs: [
-      {
-        question: "¿Las náuseas constantes siempre son por embarazo?",
-        answer:
-          "Es una de las primeras causas a considerar en mujeres en edad reproductiva, pero no la única; una prueba de embarazo y la valoración médica ayudan a confirmar el origen.",
-      },
-      {
-        question: "¿Cuándo las náuseas del embarazo son motivo de atención médica?",
-        answer:
-          "Cuando son tan intensas que impiden mantener alimentos o líquidos en el estómago, existe riesgo de deshidratación y debe buscarse atención médica sin demora.",
-      },
-    ],
-    relatedConditions: [],
-    lastReviewed: "2026-11-23",
-    image: "/images/symptoms/nauseas-constantes.jpg",
-    seo: {
-      title: "Náuseas Constantes | Ginecóloga Obstetra CDMX",
-      description:
-        "Las náuseas persistentes pueden ser un primer signo de embarazo. Valoración con la Dra. Miroslava Castro en Ciudad de México.",
-      keywords: ["náuseas constantes mujer", "náuseas embarazo CDMX", "ginecóloga obstetra"],
+        "Diagnóstico y tratamiento de irritación vaginal, bartolinitis y verrugas vulvares con la Dra. Miroslava Castro en CDMX.",
+      keywords: [
+        "verrugas vulvares tratamiento CDMX",
+        "bartolinitis bulto vulvar",
+        "irritación vaginal ginecóloga",
+      ],
     },
   },
 ];
