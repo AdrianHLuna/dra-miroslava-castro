@@ -49,6 +49,43 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es-MX" className={`${playfair.variable} ${manrope.variable} font-sans`}>
+      <head>
+        {/* Etiqueta Google Ads */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=AW-10910139035" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+
+        {/* Etiqueta de Google Analytics */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GT-K4V7XKW" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+
+        {/* Etiqueta de Google Tag Manager */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WCQ899ZC" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+      </head>
       <body className="pb-24 md:pb-0">
         <GoogleAnalytics />
         <Header />
