@@ -71,37 +71,37 @@ export default function Home() {
           animación se conserva íntegra, solo se le agregó el espacio real
           para la foto en vez de perderla al añadir la foto (instrucción
           explícita del usuario, 2026-11-24). */}
-      <section className="relative flex min-h-screen items-center overflow-hidden bg-gradient-to-b from-surface to-background px-4 py-24">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="relative flex min-h-[calc(100svh-var(--header-h)-3.5rem)] items-center overflow-hidden bg-gradient-to-b from-surface to-background px-4 py-8 md:min-h-[calc(100svh-var(--header-h))] lg:h-[calc(100svh-var(--header-h))] lg:min-h-[540px] lg:py-6">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
           <div>
             <span className="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary">
               {doctor.specialistTitle} · {doctor.subspecialty} en {doctor.city}
             </span>
-            <h1 className="font-heading mt-5 text-4xl font-bold leading-tight text-foreground md:text-5xl">
+            <h1 className="font-heading mt-4 text-3xl font-bold leading-tight text-foreground sm:text-4xl md:text-5xl">
               Salud urológica y ginecológica, sin pena y con respuestas claras
             </h1>
-            <p className="mt-5 max-w-lg text-lg text-muted-foreground">{doctor.philosophy}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <p className="mt-4 max-w-lg text-base text-muted-foreground sm:text-lg">{doctor.philosophy}</p>
+            <div className="mt-6 flex flex-wrap gap-3 lg:mt-8">
               <a
                 href={whatsappLink}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 rounded-full bg-primary px-7 py-4 font-semibold text-primary-foreground shadow-lg transition-transform hover:scale-105"
+                className="flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg transition-transform hover:scale-105 lg:py-4"
               >
                 <MessageCircle className="h-5 w-5" aria-hidden="true" />
                 Agendar por WhatsApp
               </a>
               <Link
                 href="/contacto"
-                className="flex items-center gap-2 rounded-full border border-plum/30 px-7 py-4 font-semibold text-plum transition-colors hover:bg-plum hover:text-plum-foreground"
+                className="flex items-center gap-2 rounded-full border border-plum/30 px-7 py-3.5 font-semibold text-plum transition-colors hover:bg-plum hover:text-plum-foreground lg:py-4"
               >
                 Ver ubicación y horario
               </Link>
             </div>
-            <p className="mt-6 text-xs text-muted-foreground">{formatCredentials(doctor)}</p>
+            <p className="mt-5 text-xs text-muted-foreground lg:mt-6">{formatCredentials(doctor)}</p>
           </div>
 
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-sm">
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-[280px] sm:max-w-xs lg:h-[min(500px,calc(100svh-var(--header-h)-4rem))] lg:w-auto lg:max-w-none">
             <div className="absolute inset-[-18%] opacity-80" aria-hidden="true">
               <HeroFlowMotif />
             </div>

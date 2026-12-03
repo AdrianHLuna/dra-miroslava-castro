@@ -33,6 +33,13 @@
 
   --font-heading: var(--font-playfair), "Playfair Display", Georgia, serif;
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --header-h: 6.75rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --header-h: 7.8rem;
+  }
 }
 
 @theme inline {
