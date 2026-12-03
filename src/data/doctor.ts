@@ -4,7 +4,7 @@ export const doctor: DoctorProfile = {
   name: "Miroslava Castro",
   title: "Dra.",
   specialty: "Urología Ginecológica y Ginecología",
-  specialistTitle: "Médico Ginecóloga",
+  specialistTitle: "Médico Subespecialista en Urología Ginecológica",
   subspecialty: "Urología Ginecológica",
   cedula: "7933154",
   cedulaEspecialidad: "10775334",
