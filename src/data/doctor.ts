@@ -10,6 +10,7 @@ export const doctor: DoctorProfile = {
   cedulaEspecialidad: "10775334",
   phone: "+525555687851",
   whatsapp: "+525555687851",
+  cofepris: "223301202A0803",
   // Email no confirmado por la doctora — placeholder solo para satisfacer el
   // schema (requerido por JSON-LD); nunca se muestra en la UI (AGENTS.md §9).
   email: "contacto@dra-miroslava-castro.com",
